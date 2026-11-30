@@ -160,7 +160,7 @@
 
     <div class="card">
       <h3 style="margin:0 0 6px;">Live AI Engine <span class="meta" style="font-weight:normal;">· Connected</span></h3>
-      <div class="meta" style="margin-bottom:8px;">Enter a question or prompt below and click Ask Live AI.</div>
+      <div class="meta" style="margin-bottom:8px;">Uses the reference or prompt entered at the top and evaluates it against the Graph&#275; / OvertPsyops framework. <strong>Experimental:</strong> AI output may be incomplete or inaccurate—please double-check all results and do your own research.</div>
       <div class="ai-box">
         <input id="livePrompt" type="text" value="" placeholder="Type your question or prompt..." aria-label="Question or prompt" />
         <input id="apiUrl" type="hidden" value="" />
@@ -458,7 +458,7 @@
     });
 
     document.getElementById("askAiBtn").addEventListener("click", async () => {
-      const q = (document.getElementById("livePrompt")?.value || document.getElementById("queryInput")?.value || "").trim() || "John 6:63";
+      const q = (document.getElementById("queryInput")?.value || document.getElementById("livePrompt")?.value || "").trim() || "John 6:63";
       const rawUrl = document.getElementById("apiUrl").value.trim();
       const out = document.getElementById("aiResult");
       if (!rawUrl) {
