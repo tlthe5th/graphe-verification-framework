@@ -46,44 +46,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -94,7 +94,7 @@
       "greek_reference": "Ἰωνᾶς 1:2",
       "verse_anchor": "Jonah.1.2",
       "greek_text": "ανἄστηθι και πορἔυθητι εις Νινευ+ την πὅλιν την μεγἄλην και κἤρυχον εν αυτη ὅτι ανεβηη κραυγη της κακ ιας αυτης προς με ακο υσατε λαο ι παντας λογους και προσεξ ετωη γη και παντες οι εν αυτη και ἔσται κυριος ο θεος εν υμ ιν εις μαρτ υριον κυριος εχ οικου αγιου αυτου",
-      "english_translation": "the son of Amittai, saying, Rise up and go unto Nineveh the city great, and proclaim in her! for ascended the cry of its evils to 450-* Hear, O peoples, all the words! And take heed, O earth, and all the ones in it! Even will be the God among you for a testimony – the",
+      "english_translation": "the son of Amittai, saying, Rise up and go unto Nineveh the city great, and proclaim in her! for ascended the cry of its evils to Hear, O peoples, all the words! And take heed, O earth, and all the ones in it! Even will be the God among you for a testimony – the me.",
       "morphology": [
         {
           "surface_form": "ανἄστηθι",
@@ -131,44 +131,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -179,7 +179,7 @@
       "greek_reference": "Ἰωνᾶς 1:3",
       "verse_anchor": "Jonah.1.3",
       "greek_text": "και ανεστη Ιωνας του φυγε ιν εις Θαρσε ις εκ προς ωπου κυριου και κατεβη εις Ι οππην και ἔυρε πλο ιον βαδ ιζον εις Θαρσε ις και ἔδωκε το νἄυλον αυτὅυ και ανἔβη εις αυτὅ του πλἔυσαι μετ' αυτων εις Θαρσε ις εκ προς ωπου κυριου ενεβη δι οτι ιδου κυριος εκπορε υεται εκ του τοπου αυτου και καταβ ησεται και επιβἤσεται επἴ τα ὔψη της γης",
-      "english_translation": "me. And Jonah rose up to flee into Tarshish from the face of the, and went down into Joppa; and he found a boat proceeding to Tarshish. And he gave his fare, and ascended into it to sail with them unto Tarshish from the face of the. - stepped into. from out of house his holy. For behold, the goes forth from out of his place, and will go down,",
+      "english_translation": "And Jonah rose up to flee into Tarshish from the face of the, and went down into Joppa; and he found a boat proceeding to Tarshish. And he gave his fare, and ascended into it to sail with them unto Tarshish from the face of the. - stepped into. from out of house his holy. For behold, the goes forth from out of his place, and will go down,",
       "morphology": [
         {
           "surface_form": "και",
@@ -216,44 +216,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -264,7 +264,7 @@
       "greek_reference": "Ἰωνᾶς 1:4",
       "verse_anchor": "Jonah.1.4",
       "greek_text": "και κυριος εχηγειρε πνευμα επι την θαλ ασσαν και εγενετο κλυδων μεγας εν τη θαλ ασση και το πλο ιον εκινδυνευε του συντριβ ηναι μεγα Σ και σαλευθ ησεται τα ὅρη υποκἄτωθεν αυτὅυ και αι κοιλαδες τακησονται ωσε ι κηρ ος απ ο προσὤπου πυρὅς και ως ὔδωρ καταφερὅμενον εν καταβ ασει",
-      "english_translation": "And the raised a wind upon the sea, and there became swell a great in the sea, and the - a great. and will mount upon the heights of the earth. And shall be shaken the mountains from beneath him, and the valleys shall melt away as beeswax from in front of fire, and as water being carried down in",
+      "english_translation": "And the raised a wind upon the sea, and there became swell a great in the sea, and the - a great. and will mount upon the heights of the earth. And shall be shaken the mountains from beneath him, and the valleys shall melt away as beeswax from in front of fire, and as water being carried down in boat was exposed to danger of breaking up.",
       "morphology": [
         {
           "surface_form": "και",
@@ -301,44 +301,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -349,7 +349,7 @@
       "greek_reference": "Ἰωνᾶς 1:5",
       "verse_anchor": "Jonah.1.5",
       "greek_text": "και εφοβ ηθησαν οι ναυτικοι και ανεβ οων ἔκαστος προς τον θἔον αυτὅυ και εκβολἤν εποἴησαντο των σκεὔων των εν τω πλο ιω εις την θαλασσαν του κουφισθ ηναι απ' αυτων Ιωνας δε κατεβη εις την κοιλην του πλο ιου και εκἄθευδε και ἔρεγξε δι α ας εβειαν Ιακωβ πἄντα τἄυτα και δἴα αμαρτἴαν ὅικου Ισρα ηλ τιςη ας εβεια Ιακωβ ουξιη Σαμἄρεια και τιςη αμαρτἴα ὅικου Ιὅυδα ουξἴ Ιερουσαλἤμ",
-      "english_translation": "boat was exposed to danger of breaking up. And feared the mariners, and yelled out each to his god, and an expulsion made of the items in the boat into the sea, to lighten of *-1161 them. But Jonah went down into the hold of the boat, a descent. are on account of the impiety of Jacob All these things, and because of the sin of the house of Israel. What is the impiety of Jacob? Is it not Samaria? And what is the sin of the house of Judah?",
+      "english_translation": "And feared the mariners, and yelled out each to his god, and an expulsion made of the items in the boat into the sea, to lighten of *-1161 them. But Jonah went down into the hold of the boat, a descent. are on account of the impiety of Jacob All these things, and because of the sin of the house of Israel. What is the impiety of Jacob? Is it not Samaria? And what is the sin of the house of Judah?",
       "morphology": [
         {
           "surface_form": "και",
@@ -386,44 +386,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -434,7 +434,7 @@
       "greek_reference": "Ἰωνᾶς 1:6",
       "verse_anchor": "Jonah.1.6",
       "greek_text": "και προσἤλθε προς αυτὅν ο πρωρε υς και ειπεν αυτω τι συ ρεγξεις αναστα επικαλὅυ τον θἔον σου ὅπως διασὤση ο θἔος ημἄς και ου μη απολ ωμεθα και θἤσομαι Σαμἄρειαν εις οπωροφυλἄκιον αγρὅυ και εις φυτἔιαν αμπελ ωνος και κατασπ ασω εις ξαος τους λιθους αυτης και τα θεμἔλια αυτἤς αποκαλὔψω",
-      "english_translation": "and went to sleep and snored. And drew near to him the captain, and said to him, Why do you snore? Rise up! call upon your God! that God should preserve us, and Is it not Jerusalem? And I will make Samaria for a vacant storehouse of fruits of the field, and for planting a vineyard. And I will tear down in chaos her stones;",
+      "english_translation": "and went to sleep and snored. And drew near to him the captain, and said to him, Why do you snore? Rise up! call upon your God! that God should preserve us, and Is it not Jerusalem? And I will make Samaria for a vacant storehouse of fruits of the field, and for planting a vineyard. And I will tear down in chaos her stones; in no way we should be destroyed.",
       "morphology": [
         {
           "surface_form": "και",
@@ -471,44 +471,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -519,7 +519,7 @@
       "greek_reference": "Ἰωνᾶς 1:7",
       "verse_anchor": "Jonah.1.7",
       "greek_text": "και ειπεν ἔκαστος προς τον πλησἴον αυτὅυ δἔυτε βἄλωμεν κλἤρους και επιγνωμεν τινος ενεκενη κακ ια αυτη ἔστιν και πἄντα τα γλυπτ α αυτης κατακ οψουσι και παντα τα μισθὤματα αυτἤς εμπρἤσουσιν πυρἴ και πἄντα",
-      "english_translation": "in no way we should be destroyed. And said each to his neighbor, Come, we should cast lots, and we should know for what reason this evil is and her foundations I will uncover. And all her carved images I will cut in pieces, and all her hires shall burn in fire; and all",
+      "english_translation": "And said each to his neighbor, Come, we should cast lots, and we should know for what reason this evil is and her foundations I will uncover. And all her carved images I will cut in pieces, and all her hires shall burn in fire; and all",
       "morphology": [
         {
           "surface_form": "και",
@@ -556,44 +556,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -641,44 +641,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -726,44 +726,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -811,44 +811,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -859,7 +859,7 @@
       "greek_reference": "Ἰωνᾶς 1:11",
       "verse_anchor": "Jonah.1.11",
       "greek_text": "και ειπον προς αυτον τι ποιησομεν σοι και κοπἄσειη θἄλασσα αφ' ἤμων ὅτιη θἄλασσα επορευετο και εχηγειρε μαλλον κλυδωνα",
-      "english_translation": "And they said to him, What should we do to you, that abates the sea from us? For the sea",
+      "english_translation": "And they said to him, What should we do to you, that abates the sea from us? For the sea went forth, and raised a rather great swell.",
       "morphology": [
         {
           "surface_form": "και",
@@ -896,44 +896,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:11) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:11) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:11) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:11) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:11) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:11) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:11) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:11) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:11) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:11) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -944,7 +944,7 @@
       "greek_reference": "Ἰωνᾶς 1:12",
       "verse_anchor": "Jonah.1.12",
       "greek_text": "και ειπεν Ιωνας προς αυτο υς ἄρατἔ με και εμβ αλετε εις την θἄλασσαν και κοπἄσειη θἄλασσα αφ' υμὤν δἴοτι ἔγνωκα εγὤ ὅτι δι' εμε ο κλυδ ων ο μεγας ὅυτος εφ' υμ ας εστι",
-      "english_translation": "went forth, and raised a rather great swell. And 2036-* Jonah said to them, Lift me, and cast me into the sea, and shall abate the sea from you! For I have known that on account of me [3swell 2great",
+      "english_translation": "And Jonah said to them, Lift me, and cast me into the sea, and shall abate the sea from you! For I have known that on account of me swell great this upon you is.",
       "morphology": [
         {
           "surface_form": "και",
@@ -981,44 +981,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:12) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:12) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:12) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:12) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:12) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:12) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:12) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:12) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:12) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:12) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1029,7 +1029,7 @@
       "greek_reference": "Ἰωνᾶς 1:13",
       "verse_anchor": "Jonah.1.13",
       "greek_text": "και παρεβι αζοντο οι ἄνδρες του επιστρἔψαι προς την γην και ουκ ηδὔναντο ὅτιη θαλασσα επορευετο και εχηγειρετο μαλλον επ' αυτους",
-      "english_translation": "1this 5upon 6you 4is]. And pressed on the men to turn towards the land, and they were not able, for the sea went, and it rose up rather upon",
+      "english_translation": "And pressed on the men to turn towards the land, and they were not able, for the sea went, and it rose up rather upon them.",
       "morphology": [
         {
           "surface_form": "και",
@@ -1066,44 +1066,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:13) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:13) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:13) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:13) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:13) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:13) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:13) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:13) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:13) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:13) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1114,7 +1114,7 @@
       "greek_reference": "Ἰωνᾶς 1:14",
       "verse_anchor": "Jonah.1.14",
       "greek_text": "και ανεβ οησαν προς κυριον και ἔιπαν μηδαμ ως κυριε μη απολ ωμεθα ἔνεκεν της ψυξ ης του ανθρ ωπου τουτου και μη δως",
-      "english_translation": "them. And they yelled out to the, and said, By no means, O, should you destroy us because of the soul of this man, and [3should not 4be imputed",
+      "english_translation": "And they yelled out to the, and said, By no means, O, should you destroy us because of the soul of this man, and should not be imputed against us the blood of the righteous one.",
       "morphology": [
         {
           "surface_form": "και",
@@ -1151,44 +1151,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:14) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:14) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:14) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:14) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:14) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:14) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:14) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:14) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:14) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:14) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1199,7 +1199,7 @@
       "greek_reference": "Ἰωνᾶς 1:15",
       "verse_anchor": "Jonah.1.15",
       "greek_text": "εφ' ἤμας αιμα δικαιον δι οτι συ κυριε ον τροπον εβουλου πεπο ιηκας και ἔλαβον τον Ιωνἄν και εχἔβαλον αυτὅν εις την θἄλασσαν και ἔστηη θαλασσα εκ του ςαλου αυτης",
-      "english_translation": "5against 6us the blood 2of the righteous one]. For you, O, in which manner you want, you have done. And they took Jonah, and cast him into the sea.",
+      "english_translation": "For you, O, in which manner you want, you have done. And they took Jonah, and cast him into the sea.",
       "morphology": [
         {
           "surface_form": "εφ",
@@ -1236,44 +1236,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:15) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:15) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:15) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:15) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:15) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:15) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:15) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:15) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:15) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:15) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1321,44 +1321,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:16) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:16) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:16) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:16) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:16) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:16) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:16) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:16) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:16) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:16) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1369,7 +1369,7 @@
       "greek_reference": "Ἰωνᾶς 1:17",
       "verse_anchor": "Jonah.1.17",
       "greek_text": "και προσἔταχε κὔριος κἤτει μεγἄλω καταπιε ιν τον Ιωναν και ην Ιωνας εν τη κοιλια του κητους τρεις ημ ερας και τρεις νυκτας εκ φθορ αςη ζωη μου κυριε ο θεος μου",
-      "english_translation": "And the assigned sea monster a great 1510.7.3-* to swallow Jonah. And Jonah was in the belly of the sea monster three days and three nights. 4336-* See Mt. 12:40. 3from out of 4corruption 1my life], O my God!",
+      "english_translation": "And the assigned sea monster a great 1510. to swallow Jonah. And Jonah was in the belly of the sea monster three days and three nights. See Mt. 12:40. from out of corruption my life, O my God!",
       "morphology": [
         {
           "surface_form": "και",
@@ -1406,44 +1406,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:17) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:17) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:17) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:17) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:17) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:17) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:17) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:17) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:17) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 1:17) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1454,7 +1454,7 @@
       "greek_reference": "Ἰωνᾶς 2:1",
       "verse_anchor": "Jonah.2.1",
       "greek_text": "και προση υχατο Ιωνας προς κυριον τον θεον αυτου εκ της κοιλἴας του κἤτους",
-      "english_translation": "And Jonah prayed to the his God",
+      "english_translation": "And Jonah prayed to the his God from out of the belly of the sea monster.",
       "morphology": [
         {
           "surface_form": "και",
@@ -1491,44 +1491,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1539,7 +1539,7 @@
       "greek_reference": "Ἰωνᾶς 2:2",
       "verse_anchor": "Jonah.2.2",
       "greek_text": "και ἔιπεν εβοησα εν θλιψει μου προς κυριον τον θεον μου και εισἤκουσἔ μου εκ κοιλἴας ἄδου κραυγ ης μου ἤκουσας φων ης μου",
-      "english_translation": "from out of the belly of the sea monster. And he said, I yelled in my affliction to the my God, and he hearkened to me. From out of the belly of Hades",
+      "english_translation": "And he said, I yelled in my affliction to the my God, and he hearkened to me. From out of the belly of Hades was my cry – you heard my voice.",
       "morphology": [
         {
           "surface_form": "και",
@@ -1576,44 +1576,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1624,7 +1624,7 @@
       "greek_reference": "Ἰωνᾶς 2:3",
       "verse_anchor": "Jonah.2.3",
       "greek_text": "απ ερριψας με εις βαθη καρδ ιας θαλ ασσης και ποταμο ιεκυκλως αν με παντες οι μετεωρισμο ι σου και τα κυματ α σου επ' εμε δι ηλθον",
-      "english_translation": "was my cry – you heard my voice. You threw me into the depths of the heart of the sea, and rivers encircled me. All your crests and your waves [2upon 3me",
+      "english_translation": "You threw me into the depths of the heart of the sea, and rivers encircled me. All your crests and your waves upon me went.",
       "morphology": [
         {
           "surface_form": "απ",
@@ -1661,44 +1661,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1709,7 +1709,7 @@
       "greek_reference": "Ἰωνᾶς 2:4",
       "verse_anchor": "Jonah.2.4",
       "greek_text": "και εγω ειπα απ ωσμαι εχ οφθαλμὤν σου ἄρα προσθἤσω του επιβλἔψαι προς ναον τον αγιον σου",
-      "english_translation": "1went]. And I said, Have I been thrust away from out of your eyes? Surely I shall proceed to look towards",
+      "english_translation": "And I said, Have I been thrust away from out of your eyes? Surely I shall proceed to look towards",
       "morphology": [
         {
           "surface_form": "και",
@@ -1746,44 +1746,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1831,44 +1831,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1879,7 +1879,7 @@
       "greek_reference": "Ἰωνᾶς 2:6",
       "verse_anchor": "Jonah.2.6",
       "greek_text": "εις σξισμ ας ορεων κατεβην εις γην ης οι μοξλὅι αυτἤς κἄτοξοι αἴωνιοι και αναβἤτω",
-      "english_translation": "went down head My. Into the fissures of mountains I went down; into the earth of which its bars holds are the eternal. Yet let [2ascend",
+      "english_translation": "went down head My. Into the fissures of mountains I went down; into the earth of which its bars holds are the eternal. Yet let ascend",
       "morphology": [
         {
           "surface_form": "εις",
@@ -1916,44 +1916,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2001,44 +2001,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2049,7 +2049,7 @@
       "greek_reference": "Ἰωνᾶς 2:8",
       "verse_anchor": "Jonah.2.8",
       "greek_text": "φυλασς ομενοι ματαια και ψευδη ἔλεον αυτὤν εγκατἔλιπον",
-      "english_translation": "The ones watching vanities and lies [2their mercy",
+      "english_translation": "The ones watching vanities and lies their mercy abandoned.",
       "morphology": [
         {
           "surface_form": "φυλασς",
@@ -2086,44 +2086,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2134,7 +2134,7 @@
       "greek_reference": "Ἰωνᾶς 2:9",
       "verse_anchor": "Jonah.2.9",
       "greek_text": "εγὤ δε μετἄ φωνἤς αινἔσεως και εχομολογ ησεως θυσω σοι ὅσα ηυχαμην αποδ ωσω σοι εις σωτηρ ιαν μου τω κυριω",
-      "english_translation": "1abandoned]. But I with the voice of praise and acknowledgment will sacrifice to you. As much as I vowed I will render to you. For my deliverance is by the.",
+      "english_translation": "But I with the voice of praise and acknowledgment will sacrifice to you. As much as I vowed I will render to you. For my deliverance is by the.",
       "morphology": [
         {
           "surface_form": "εγὤ",
@@ -2171,44 +2171,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2256,44 +2256,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 2:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2341,44 +2341,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2389,7 +2389,7 @@
       "greek_reference": "Ἰωνᾶς 3:2",
       "verse_anchor": "Jonah.3.2",
       "greek_text": "αναστηθι πορε υθητι εις Νινευ+ την πολιν την μεγ αλην και κηρυχον εν αυτη κατἄ το κἤρυγμα το ἔμπροσθεν ο εγὤ ελαλησα προς σε",
-      "english_translation": "from a second time, saying, Rise up, go unto Nineveh the city great, and proclaim in her according to the proclamation, the one [6before 1which 2I 450-*",
+      "english_translation": "from a second time, saying, Rise up, go unto Nineveh the city great, and proclaim in her according to the proclamation, the one before which I spoke to you!",
       "morphology": [
         {
           "surface_form": "αναστηθι",
@@ -2426,44 +2426,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2474,7 +2474,7 @@
       "greek_reference": "Ἰωνᾶς 3:3",
       "verse_anchor": "Jonah.3.3",
       "greek_text": "και ανεστη Ιωνας και επορευθη εις Νινευ+ καθ α ελαλησε κυριοςη δε Νινευ+ ην πὅλις μεγἄλη τω θἔω ωσἔι πορἔιας οδὅυ τρἴων ημερ ων",
-      "english_translation": "3spoke 4to 5you]! And Jonah rose up, and went into Nineveh, as the spoke. And Nineveh was city a great to God, as the goings of a journey of three 756-*",
+      "english_translation": "And Jonah rose up, and went into Nineveh, as the spoke. And Nineveh was city a great to God, as the goings of a journey of three days.",
       "morphology": [
         {
           "surface_form": "και",
@@ -2511,44 +2511,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2559,7 +2559,7 @@
       "greek_reference": "Ἰωνᾶς 3:4",
       "verse_anchor": "Jonah.3.4",
       "greek_text": "και ἤρχατο Ιωνἄς του εισπορε υεσθαι εις την πὅλιν ωσἔι πορἔιαν ημἔρας μἴας και εκἤρυχε και ειπεν ἔτι τρεις ημ εραι και Νινευ+ καταστραφ ησεται",
-      "english_translation": "days. And Jonah began to enter into the city, as the going day of one. And he proclaimed, and said, Yet three days, and Nineveh shall be eradicated.",
+      "english_translation": "And Jonah began to enter into the city, as the going day of one. And he proclaimed, and said, Yet three days, and Nineveh shall be eradicated.",
       "morphology": [
         {
           "surface_form": "και",
@@ -2596,44 +2596,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2681,44 +2681,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2729,7 +2729,7 @@
       "greek_reference": "Ἰωνᾶς 3:6",
       "verse_anchor": "Jonah.3.6",
       "greek_text": "και ἤγγισεν ο λογος προς τον βασιλ εα Νινευ+ και εχανεστη απ ο του θρονου αυτου και περιειλατο την στολ ην αυτου αφ' εαυτου και περιεβἄλετο σἄκκον και εκἄθισεν επἴ σποδὅυ ενεδυσατο φυγε ιν εις Θαρσε ις δι οτι ἔγνων ὅτι συ ελεημων και οικτιρμων μακρ οθυμος και πολυ ελεος και μετανὅων επἴ ταις κακἴαις",
-      "english_translation": "And approached λόγος (logic/reason) to the king of Nineveh; and he rose up from his throne, and removed his apparel from himself, and - put on. to flee unto Tarshish; for I knew that you are merciful and pitying, lenient and full of mercy, and",
+      "english_translation": "And approached λόγος (logic/reason) to the king of Nineveh; and he rose up from his throne, and removed his apparel from himself, and - put on. to flee unto Tarshish; for I knew that you are merciful and pitying, lenient and full of mercy, and wore sackcloth, and sat upon ashes.",
       "morphology": [
         {
           "surface_form": "και",
@@ -2766,44 +2766,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2814,7 +2814,7 @@
       "greek_reference": "Ἰωνᾶς 3:7",
       "verse_anchor": "Jonah.3.7",
       "greek_text": "και εκηρυξθη και ερρεθη εν τη Νινευ+ παρ α του βασιλ εως και παρ α των μεγιστ ανων αυτου λεγοντων οι ἄνθρωποι και τα κτἤνη και οι βὅες και τα πρὅβατα μη γευς ασθωσαν μηδ ε νεμεσθωσαν και ὔδωρ μη πἴετωσαν",
-      "english_translation": "wore sackcloth, and sat upon ashes. And it was proclaimed and was spoken in Nineveh by the king, and by his great men, saying, The men, and the cattle, and the oxen, and the sheep – let them not taste, nor feed, and [2water",
+      "english_translation": "And it was proclaimed and was spoken in Nineveh by the king, and by his great men, saying, The men, and the cattle, and the oxen, and the sheep – let them not taste, nor feed, and water let them not drink!",
       "morphology": [
         {
           "surface_form": "και",
@@ -2851,44 +2851,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2899,7 +2899,7 @@
       "greek_reference": "Ἰωνᾶς 3:8",
       "verse_anchor": "Jonah.3.8",
       "greek_text": "και περιεβἄλλοντο σἄκκους οι ἄνθρωποι και τα κτηνη και ανεβ οησαν προς τον θεον εκτενὤς και απἔστρεψαν ἔκαστος απὅ της οδὅυ αυτὤν της πονηρ ας και απ ο της αδικιας της εν ξερς ιν αυτων λεγοντες περιεθεντο",
-      "english_translation": "1let them not drink]! And put around sackcloths the men and the cattle, and yelled out to God intensely. And turned each from way their wicked, and from the iniquity in their hands, - put around.",
+      "english_translation": "And put around sackcloths the men and the cattle, and yelled out to God intensely. And turned each from way their wicked, and from the iniquity in their hands, - put around.",
       "morphology": [
         {
           "surface_form": "και",
@@ -2936,44 +2936,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2984,7 +2984,7 @@
       "greek_reference": "Ἰωνᾶς 3:9",
       "verse_anchor": "Jonah.3.9",
       "greek_text": "τις οιδεν ει μετανο ησει ο θἔος και αποστρἔψει εχ οργἤς θυμὅυ αυτὅυ και ου μη απολ ωμεθα",
-      "english_translation": "saying, Who has known if shall change his mind God, and shall turn from the anger of his rage,",
+      "english_translation": "Who has known if shall change his mind God, and shall turn from the anger of his rage, and in no way should we perish?",
       "morphology": [
         {
           "surface_form": "τις",
@@ -3021,44 +3021,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3069,7 +3069,7 @@
       "greek_reference": "Ἰωνᾶς 3:10",
       "verse_anchor": "Jonah.3.10",
       "greek_text": "και ειδεν ο θεος τα ἔργα αυτὤν ὅτι απἔστρεψαν απὅ των οδὤν αυτὤν των πονηρ ων και μετενοησεν ο θεος επι τη κακ ιαη ελἄλησε του ποἴησαι αυτὅις και ουκ επὅιησε παρεκλἤθη Σ",
-      "english_translation": "and in no way should we perish? And God saw their works, that they turned from ways their wicked; and God changed his mind over the evil which he spoke to do to them; and he did not do it. 3076-* - relented.",
+      "english_translation": "And God saw their works, that they turned from ways their wicked; and God changed his mind over the evil which he spoke to do to them; and he did not do it. - relented.",
       "morphology": [
         {
           "surface_form": "και",
@@ -3106,44 +3106,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 3:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3154,7 +3154,7 @@
       "greek_reference": "Ἰωνᾶς 4:1",
       "verse_anchor": "Jonah.4.1",
       "greek_text": "και ελυπ ηθη Ιωνας λυπην μεγ αλην και συνεξὔθη",
-      "english_translation": "And Jonah was grieved distress with great, and",
+      "english_translation": "And Jonah was grieved distress with great, and was confounded.",
       "morphology": [
         {
           "surface_form": "και",
@@ -3191,44 +3191,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3239,7 +3239,7 @@
       "greek_reference": "Ἰωνᾶς 4:2",
       "verse_anchor": "Jonah.4.2",
       "greek_text": "και προσἔυχατο προς κὔριον και ειπεν ω κυριε ὅυξ ὅυτοι οι λογοι μου ἔτι ὅντος μου εν τη γη μου δι α τουτο προ εφθασα του παρακαλο υμενος",
-      "english_translation": "was confounded. And he prayed to the, and said, O, were not these my words still being in my land? Because of this I thought beforehand - relenting.",
+      "english_translation": "And he prayed to the, and said, O, were not these my words still being in my land? Because of this I thought beforehand - relenting.",
       "morphology": [
         {
           "surface_form": "και",
@@ -3276,44 +3276,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3361,44 +3361,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3409,7 +3409,7 @@
       "greek_reference": "Ἰωνᾶς 4:4",
       "verse_anchor": "Jonah.4.4",
       "greek_text": "και ειπἔ κὔριος ει σφ οδρα λελυπησαι συ",
-      "english_translation": "for me to die than live. And the said, Have 1831-*",
+      "english_translation": "for me to die than live. And the said, Have exceedingly been grieved you?",
       "morphology": [
         {
           "surface_form": "και",
@@ -3446,44 +3446,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3494,7 +3494,7 @@
       "greek_reference": "Ἰωνᾶς 4:5",
       "verse_anchor": "Jonah.4.5",
       "greek_text": "και εχηλθεν Ιωνας εκ της πὅλεως και εκἄθισεν απἔναντι της πὅλεως και εποιησεν αυτω εκει σκην ην και εκαθητο υποκ ατω αυτης ἔως ου απ ιδη τι ἔσται τη πολει κατα ανατολας",
-      "english_translation": "exceedingly been grieved you? And Jonah went forth from out of the city, and sat before the city, and made to himself there a tent, and sat down underneath it, unto of which he could look over what will be to the city. - according to the east.",
+      "english_translation": "And Jonah went forth from out of the city, and sat before the city, and made to himself there a tent, and sat down underneath it, unto of which he could look over what will be to the city. - according to the east.",
       "morphology": [
         {
           "surface_form": "και",
@@ -3531,44 +3531,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3579,7 +3579,7 @@
       "greek_reference": "Ἰωνᾶς 4:6",
       "verse_anchor": "Jonah.4.6",
       "greek_text": "και προς εταχε κυριος ο θεος κολοκ υνθη και ανἔβη υπἔρ κεφαλἤς Ιωνἄ του ἔιναισκἴαν υπερἄνω της κεφαλ ης αυτου του σκιαζειναυτω απ ο των κακ ων αυτου και εξἄρη Ιωνἄς επἴ τη κολοκὔνθη ξαρἄν μεγἄλην",
-      "english_translation": "And assigned the God a gourd; and it ascended above the head of Jonah, to be shading up above his head, to shade him from his hurts. 5463-* And Jonah rejoiced over the gourd joy with great. See CP for variants.",
+      "english_translation": "And assigned the God a gourd; and it ascended above the head of Jonah, to be shading up above his head, to shade him from his hurts. And Jonah rejoiced over the gourd joy with great. See CP for variants.",
       "morphology": [
         {
           "surface_form": "και",
@@ -3616,44 +3616,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3701,44 +3701,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3749,7 +3749,7 @@
       "greek_reference": "Ἰωνᾶς 4:8",
       "verse_anchor": "Jonah.4.8",
       "greek_text": "και εγενετο ἄμα τω ανατε ιλαιτον ἤλιον και προς εταχεν ο θεοςπνευματι καυσωνι συγκα ιοντι και επαταχεν ο ἤλιος επι την κεφαλ ην Ιωνα και ωλιγοψ υξει και απελ εγετο την ψυξ ην αυτου και ειπε καλ ον μοι το αποθανε ινη ζην",
-      "english_translation": "And it came to pass at the same time as the rising of the sun, and God assigned wind a burning to burn. And struck the sun upon the head of Jonah, and he became faint-hearted, and resigned of his life, and",
+      "english_translation": "And it came to pass at the same time as the rising of the sun, and God assigned wind a burning to burn. And struck the sun upon the head of Jonah, and he became faint-hearted, and resigned of his life, and said, Better for me to die than live.",
       "morphology": [
         {
           "surface_form": "και",
@@ -3786,44 +3786,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3834,7 +3834,7 @@
       "greek_reference": "Ἰωνᾶς 4:9",
       "verse_anchor": "Jonah.4.9",
       "greek_text": "και ειπεν ο θεος προς Ιωναν ει σφ οδρα λελυπησαι συ επι τη κολοκ υνθη και ειπε σφ οδρα λελυπημαι",
-      "english_translation": "said, Better for me to die than live. And said God to Jonah, Have exceedingly been grieved you over the gourd? And he said, [3exceedingly 2have been grieved See Bos for variants.",
+      "english_translation": "And said God to Jonah, Have exceedingly been grieved you over the gourd? And he said, exceedingly have been grieved See Bos for variants.",
       "morphology": [
         {
           "surface_form": "και",
@@ -3871,44 +3871,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3919,7 +3919,7 @@
       "greek_reference": "Ἰωνᾶς 4:10",
       "verse_anchor": "Jonah.4.10",
       "greek_text": "εγω ἔως θανατου και ειπε κυριος συ μεν εφεισω υπ ερ της κολοκ υνθης υπ ερ ης ουκ εκακοπ αθησας επ' αυτἤ ουδἔ εχἔθρεψας αυτἤνη εγενἤθη υπὅ νὔκτα και υπ ο νυκτα απ ωλετο",
-      "english_translation": "1I] unto death. And the said, You indeed spared for the gourd, for of which you suffered not hardship over her, nor nourished her; which became during the night",
+      "english_translation": "I unto death. And the said, You indeed spared for the gourd, for of which you suffered not hardship over her, nor nourished her; which became during the night and during the night perished.",
       "morphology": [
         {
           "surface_form": "εγω",
@@ -3956,44 +3956,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -4004,7 +4004,7 @@
       "greek_reference": "Ἰωνᾶς 4:11",
       "verse_anchor": "Jonah.4.11",
       "greek_text": "εγω δε ου φεισομαι υπ ερ Νινευ+ της πολεως της μεγ αλης ενη κατοικουσι εν αυτη πλε ιουςη δωδεκα μυριαδες ανθρ ωπων οιτινες ουκ εγνωσαν δεχι αν αυτωνη αριστεραν αυτων και κτηνη πολλἄ",
-      "english_translation": "and during the night perished. But I, shall I not spare for Nineveh, the city great, in which dwells in her more than twelve myriads of men who knew not their right or their left, and cattle much?",
+      "english_translation": "But I, shall I not spare for Nineveh, the city great, in which dwells in her more than twelve myriads of men who knew not their right or their left, and cattle much?",
       "morphology": [
         {
           "surface_form": "εγω",
@@ -4041,44 +4041,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:11) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:11) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:11) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:11) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:11) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:11) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:11) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:11) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:11) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Jonah 4:11) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",

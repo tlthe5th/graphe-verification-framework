@@ -46,44 +46,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -94,7 +94,7 @@
       "greek_reference": "Ὀβδιού 1:2",
       "verse_anchor": "Obad.1.2",
       "greek_text": "ιδὅυ ολιγοστὅν δἔδωκἄ σε εν τοις ἔθνεσιν ητιμωμ ενος συ σφ οδρα",
-      "english_translation": "Behold, very few I have made you among the",
+      "english_translation": "Behold, very few I have made you among the nations; you have been disgraced exceedingly.",
       "morphology": [
         {
           "surface_form": "ιδὅυ",
@@ -131,44 +131,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -179,7 +179,7 @@
       "greek_reference": "Ὀβδιού 1:3",
       "verse_anchor": "Obad.1.3",
       "greek_text": "υπερηφαν ια της καρδ ιας σου επηρ ε σε κατασκηνο υντα εν ταις οπα ις των πετρων υψ ων κατοικιαν αυτου λεγων εν καρδ ια αυτου τις καταχει με επι την γην",
-      "english_translation": "nations; you have been disgraced exceedingly. Pride of your heart lifted you up, encamping in the openings of the rocks, exalting his dwelling, saying in his heart, Who shall lead me down unto the ground?",
+      "english_translation": "Pride of your heart lifted you up, encamping in the openings of the rocks, exalting his dwelling, saying in his heart, Who shall lead me down unto the ground?",
       "morphology": [
         {
           "surface_form": "υπερηφαν",
@@ -216,44 +216,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -264,7 +264,7 @@
       "greek_reference": "Ὀβδιού 1:4",
       "verse_anchor": "Obad.1.4",
       "greek_text": "εαν μετεωρισθ ης ως αετος και εαν ἄναμἔσον των ἄστρων θης νοσσι αν σου εκἔιθεν κατἄχω σε λἔγει κὔριος",
-      "english_translation": "If you should rise up on high as an eagle, and if in the midst of the stars you should put your nest,",
+      "english_translation": "If you should rise up on high as an eagle, and if in the midst of the stars you should put your nest, from there I will lead you down, says the.",
       "morphology": [
         {
           "surface_form": "εαν",
@@ -301,44 +301,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -349,7 +349,7 @@
       "greek_reference": "Ὀβδιού 1:5",
       "verse_anchor": "Obad.1.5",
       "greek_text": "ει κλεπται ειςηλθον προς σεη ληστα ι νυκτος που αν απερρ ιφης ουκ αν ἔκλεψαν τα ικανα εαυτοις και ει τρυγητα ι ειςηλθον προς σε ουκ αν υπελε ιποντο επιφυλλ ιδα",
-      "english_translation": "from there I will lead you down, says the. If thieves entered to you, or robbers by night (how ever you were reeled), would not they have stolen the things fit for themselves? And if grape gatherers entered to you, would not they have left behind a gleaning? 1830-*",
+      "english_translation": "If thieves entered to you, or robbers by night (how ever you were reeled), would not they have stolen the things fit for themselves? And if grape gatherers entered to you, would not they have left behind a gleaning?",
       "morphology": [
         {
           "surface_form": "ει",
@@ -386,44 +386,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -434,7 +434,7 @@
       "greek_reference": "Ὀβδιού 1:6",
       "verse_anchor": "Obad.1.6",
       "greek_text": "πως εχηρευνηθη Ησαυ και κατελ ηφθη τα κεκρυμμἔνα αυτὅυ",
-      "english_translation": "O how was Esau searched out, and [2forsaken 1the things",
+      "english_translation": "O how was Esau searched out, and forsaken the things of his having been hidden.",
       "morphology": [
         {
           "surface_form": "πως",
@@ -471,44 +471,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -519,7 +519,7 @@
       "greek_reference": "Ὀβδιού 1:7",
       "verse_anchor": "Obad.1.7",
       "greek_text": "ἔως των ορἴων εχαπ εστειλαν σε παντες οι ἄνδρες της διαθηκης σου αντεστης αν σοι ηδυν ασθησαν προς σε ἄνδρες ειρηνικοι σοι ἔθηκαν ἔνεδρα υποκ ατω σου ουκ εστι ςυνεσις εν αυτο ις",
-      "english_translation": "3of his having been hidden]. Unto the borders they sent you; all the men of your covenant opposed you; they prevailed against you; men peaceable with you put an ambush underneath you; there is not",
+      "english_translation": "Unto the borders they sent you; all the men of your covenant opposed you; they prevailed against you; men peaceable with you put an ambush underneath you; there is not an understanding in them.",
       "morphology": [
         {
           "surface_form": "ἔως",
@@ -556,44 +556,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -604,7 +604,7 @@
       "greek_reference": "Ὀβδιού 1:8",
       "verse_anchor": "Obad.1.8",
       "greek_text": "εν τη ημ ερα εκεινη λεγει κυριος απολ ω σοφο υς εκ Ι",
-      "english_translation": "an understanding in them. In that day, says the, I will destroy the wise ones from out of",
+      "english_translation": "In that day, says the, I will destroy the wise ones from out of of Esau.",
       "morphology": [
         {
           "surface_form": "εν",
@@ -641,44 +641,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -689,7 +689,7 @@
       "greek_reference": "Ὀβδιού 1:9",
       "verse_anchor": "Obad.1.9",
       "greek_text": "και πτοηθ ησονται οι μαξητα ι σου οι εκ Θαιμ αν ὅπως εχαρθη ἄνθρωπος εχ ὅρους Ἤσαυ",
-      "english_translation": "of Esau. And shall be terrified your warriors (the ones from out of Teman), so that [2shall be removed See CP for variants.",
+      "english_translation": "And shall be terrified your warriors (the ones from out of Teman), so that shall be removed See CP for variants.",
       "morphology": [
         {
           "surface_form": "και",
@@ -726,44 +726,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -774,7 +774,7 @@
       "greek_reference": "Ὀβδιού 1:10",
       "verse_anchor": "Obad.1.10",
       "greek_text": "δι α την σφαγἤν και την ασἔβειαν κατἄ αδελφὅυ σου Ιακωβ καλ υψει σε αισξ υνη και εχαρθηση εις τον αιωνα κατα",
-      "english_translation": "1man] from out of the mountain of Esau. Because of the slaughter and the impiety against your brother Jacob shall cover you shame, and you shall be removed & Six. omit.",
+      "english_translation": "man from out of the mountain of Esau. Because of the slaughter and the impiety against your brother Jacob shall cover you shame, and you shall be removed & Six. omit.",
       "morphology": [
         {
           "surface_form": "δι",
@@ -811,44 +811,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -896,44 +896,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:11) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:11) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:11) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:11) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:11) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:11) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:11) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:11) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:11) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:11) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -981,44 +981,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:12) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:12) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:12) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:12) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:12) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:12) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:12) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:12) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:12) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:12) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1066,44 +1066,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:13) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:13) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:13) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:13) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:13) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:13) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:13) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:13) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:13) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:13) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1151,44 +1151,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:14) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:14) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:14) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:14) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:14) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:14) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:14) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:14) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:14) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:14) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1236,44 +1236,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:15) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:15) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:15) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:15) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:15) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:15) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:15) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:15) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:15) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:15) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1321,44 +1321,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:16) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:16) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:16) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:16) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:16) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:16) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:16) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:16) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:16) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:16) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1406,44 +1406,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:17) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:17) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:17) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:17) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:17) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:17) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:17) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:17) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:17) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:17) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1454,7 +1454,7 @@
       "greek_reference": "Ὀβδιού 1:18",
       "verse_anchor": "Obad.1.18",
       "greek_text": "και ἔσται ο ὅικος Ιακωβ πυρ και ο ὅικος Ιως ηφ φλοχ ο δε ὅικος Ησαυ εις καλ αμην και εκκαυθ ησονται εις αυτο υς και καταφ αγονται αυτο υς και ουκ ἔσται πυροφὅρος τω ὅικω Ησἄυ ὅτι κυριος ελαλησε",
-      "english_translation": "And will be the house of Jacob fire, and the house of Joseph a flame, but the house of Esau for stubble, and they shall be burnt in them, and they shall devour them; and there will not be a bearing of wheat to the house of Esau;",
+      "english_translation": "And will be the house of Jacob fire, and the house of Joseph a flame, but the house of Esau for stubble, and they shall be burnt in them, and they shall devour them; and there will not be a bearing of wheat to the house of Esau; for the spoke.",
       "morphology": [
         {
           "surface_form": "και",
@@ -1491,44 +1491,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:18) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:18) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:18) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:18) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:18) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:18) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:18) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:18) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:18) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:18) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1539,7 +1539,7 @@
       "greek_reference": "Ὀβδιού 1:19",
       "verse_anchor": "Obad.1.19",
       "greek_text": "και κατακληρονομ ησουσιν οι εν Ναγ εβ το ὅρος το Ησαυ και οι εν τη Σεφηλἄ τους αλλοφὔλους και κατακληρονομ ησουσι το ὅρος Εφρα+μ και το πεδιον Σαμαρε ιας και Βενιαμ ιν και την Γαλααδ ιτιν",
-      "english_translation": "for the spoke. And shall inherit the ones in the Negev the mountain of Esau, and the ones dwelling in the Sephela the Philistines; and they shall inherit the mountain of Ephraim, and the plain of Samaria, and Benjamin, and the land of Gilead.",
+      "english_translation": "And shall inherit the ones in the Negev the mountain of Esau, and the ones dwelling in the Sephela the Philistines; and they shall inherit the mountain of Ephraim, and the plain of Samaria, and Benjamin, and the land of Gilead.",
       "morphology": [
         {
           "surface_form": "και",
@@ -1576,44 +1576,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:19) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:19) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:19) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:19) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:19) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:19) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:19) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:19) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:19) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:19) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1624,7 +1624,7 @@
       "greek_reference": "Ὀβδιού 1:20",
       "verse_anchor": "Obad.1.20",
       "greek_text": "και της μετοικες ιαςη αρξη αυτη τοις υιοις Ισρα ηλ τη των Ξανανα ιων ἔως Σαρ επτων καιη μετοικες ια Ιερουσαλ ημ ἔως Εφραθ α κληρονομ ησουσι τας πολεις του Ναγ εβ",
-      "english_translation": "And the displacement, the one of this company, to the sons of Israel shall inherit that of the Canaanites, unto Zarephath; and the displacement of Jerusalem unto Ephratah",
+      "english_translation": "And the displacement, the one of this company, to the sons of Israel shall inherit that of the Canaanites, unto Zarephath; and the displacement of Jerusalem unto Ephratah shall inherit the cities of the Negev.",
       "morphology": [
         {
           "surface_form": "και",
@@ -1661,44 +1661,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:20) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:20) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:20) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:20) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:20) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:20) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:20) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:20) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:20) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:20) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1709,7 +1709,7 @@
       "greek_reference": "Ὀβδιού 1:21",
       "verse_anchor": "Obad.1.21",
       "greek_text": "και αναβ ησονται ανασωζ ομενοι εχ ὅρους Σιων",
-      "english_translation": "shall inherit the cities of the Negev. And shall ascend the ones being rescued from out of Mount Zion",
+      "english_translation": "And shall ascend the ones being rescued from out of Mount Zion",
       "morphology": [
         {
           "surface_form": "και",
@@ -1746,44 +1746,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:21) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:21) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:21) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:21) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:21) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:21) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:21) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:21) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:21) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Obadiah 1:21) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",

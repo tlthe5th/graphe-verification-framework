@@ -359,7 +359,10 @@ def _match_verse_part(passage: dict[str, Any], eng_book: str, verse_part: str) -
     if not verse_part:
         return True
 
-    target = _normalize_dash_and_spacing(verse_part).replace(" ", "")
+    raw_vp = _normalize_dash_and_spacing(verse_part)
+    # Convert space-separated chapter/verse like "3 16" or "22 37-39" into "3:16" / "22:37-39"
+    raw_vp = re.sub(r"\b(\d+)\s+(\d+(?:[\u2013\u2014-]\d+)?)\b", r"\1:\2", raw_vp)
+    target = raw_vp.replace(" ", "")
     target_dot = target.replace(":", ".")
 
     # Match exact "Book chapter:verse" in reference or ".chapter.verse" in verse_anchor

@@ -46,44 +46,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -94,7 +94,7 @@
       "greek_reference": "Ἀγγαῖος 1:2",
       "verse_anchor": "Hag.1.2",
       "greek_text": "ταδε λεγει κυριος παντοκρ ατωρ λεγων ο λαος ουτος λεγουσιν ουκ ἤκει ο καιρος του οικοδομ ησαι τον ὅικον κυριου ο θἔος τον δυνἄμεων",
-      "english_translation": "the priest great, saying, Thus says the almighty, saying, This people say, [3 is not 4come - the God of forces.",
+      "english_translation": "the priest great, saying, Thus says the almighty, saying, This people say, 3 is not come - the God of forces.",
       "morphology": [
         {
           "surface_form": "ταδε",
@@ -131,44 +131,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -179,7 +179,7 @@
       "greek_reference": "Ἀγγαῖος 1:3",
       "verse_anchor": "Hag.1.3",
       "greek_text": "και εγενετο λογος κυριου εν ξειρι Αγγα ιου του προφ ητου λεγων",
-      "english_translation": "1The 2time] to build the house of the. And came to pass λόγος (logic/reason) of the by the hand of Haggai the",
+      "english_translation": "The time to build the house of the. And came to pass λόγος (logic/reason) of the by the hand of Haggai the prophet,",
       "morphology": [
         {
           "surface_form": "και",
@@ -216,44 +216,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -264,7 +264,7 @@
       "greek_reference": "Ἀγγαῖος 1:4",
       "verse_anchor": "Hag.1.4",
       "greek_text": "ει μεν καιρος υμ ιν ἔστι του οικεινεν ὅικοις υμ ων κοιλοστ αθμοις ο δε ὅικος ὅυτος εχηρημωται",
-      "english_translation": "prophet, saying, Is indeed time for you it to live in houses your vaulted, but this house See Bos for variants.",
+      "english_translation": "Is indeed time for you it to live in houses your vaulted, but this house See Bos for variants.",
       "morphology": [
         {
           "surface_form": "ει",
@@ -301,44 +301,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -386,44 +386,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -434,7 +434,7 @@
       "greek_reference": "Ἀγγαῖος 1:6",
       "verse_anchor": "Hag.1.6",
       "greek_text": "εσπε ιρατε πολλ α και εισηνεγκατε ολιγα εφαγετε και ουκ εις πλησμονἤν επἴετε και ουκ εις μἔθην περιεβαλεσθε και ουκ εθερμανθητε εν αυτο ις και ο τους μισθο υς συν αγων συν ηγαγεν εις δεσμ ον τετρυπημ ενον",
-      "english_translation": "You sowed much, and carried in little; you ate, and not unto fullness; you drank, and not unto intoxication; you clothed yourselves, and were not heated by these; and the one of the ones wages gathering, gathered them",
+      "english_translation": "You sowed much, and carried in little; you ate, and not unto fullness; you drank, and not unto intoxication; you clothed yourselves, and were not heated by these; and the one of the ones wages gathering, gathered them in a bundle having holes being made in it.",
       "morphology": [
         {
           "surface_form": "εσπε",
@@ -471,44 +471,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -519,7 +519,7 @@
       "greek_reference": "Ἀγγαῖος 1:7",
       "verse_anchor": "Hag.1.7",
       "greek_text": "ταδε λεγει κυριος παντοκρ ατωρ θεσθε τας καρδ ιας υμ ων εις τας οδὅυς υμὤν",
-      "english_translation": "in a bundle having holes being made in it. Thus says the almighty, Establish your hearts for",
+      "english_translation": "Thus says the almighty, Establish your hearts for your ways!",
       "morphology": [
         {
           "surface_form": "ταδε",
@@ -556,44 +556,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -604,7 +604,7 @@
       "greek_reference": "Ἀγγαῖος 1:8",
       "verse_anchor": "Hag.1.8",
       "greek_text": "ανἄβητε εις το ὅρος και κὅψατε χυλα και οικοδομ ησετε τον ὅικον και ευδοκησω εν",
-      "english_translation": "your ways! Ascend into the mountain, and cut wood! And you shall build the house, and I will think well by",
+      "english_translation": "Ascend into the mountain, and cut wood! And you shall build the house, and I will think well by it, and will be glorified, said the.",
       "morphology": [
         {
           "surface_form": "ανἄβητε",
@@ -641,44 +641,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -689,7 +689,7 @@
       "greek_reference": "Ἀγγαῖος 1:9",
       "verse_anchor": "Hag.1.9",
       "greek_text": "αυτω και ενδοχασθ ησομαι ειπεν κυριος επεβλ εψατε εις πολλ α και εγενετο ολιγα και εισηνεξθη εις τον ὅικον και εχεφυσησα αυτα δι α τουτο ταδε λεγει κυριος παντοκρ ατωρ ανθ' ων ο οικος μου ἔστιν ερημὅς υμἔις δε δἴωκετε ἔκαστος εις τον ὅικον αυτὅυ",
-      "english_translation": "it, and will be glorified, said the. You looked for much, and there became little; and it was carried into the house, and I blew it away. On account of this, thus says the almighty, Because my house is deserted, and you pursue each unto his own house –",
+      "english_translation": "You looked for much, and there became little; and it was carried into the house, and I blew it away. On account of this, thus says the almighty, Because my house is deserted, and you pursue each unto his own house –",
       "morphology": [
         {
           "surface_form": "αυτω",
@@ -726,44 +726,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -774,7 +774,7 @@
       "greek_reference": "Ἀγγαῖος 1:10",
       "verse_anchor": "Hag.1.10",
       "greek_text": "δι α τουτο ανεχει ο ουραν ος απ ο δροσου καιη γη υποστελε ιται τα εκφ ορια αυτης",
-      "english_translation": "on account of this witholds the heaven of dew,",
+      "english_translation": "on account of this witholds the heaven of dew, and the earth keeps back her resources.",
       "morphology": [
         {
           "surface_form": "δι",
@@ -811,44 +811,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -859,7 +859,7 @@
       "greek_reference": "Ἀγγαῖος 1:11",
       "verse_anchor": "Hag.1.11",
       "greek_text": "και επαχω ρομφα ιαν επι την γην και επι τα ὅρη και επι τον ςιτονκαι επι τον οινονκαι επι το ἔλαιον και ὅσα εκφ ερειη γη και επι τους ανθρ ωπους και επι τα κτηνη και επι παντας τους πὅνους των ξειρὤν αυτὤν",
-      "english_translation": "and the earth keeps back her resources. And I will bring the broadsword upon the land, and upon the mountains, and upon the grain, and upon the wine, and upon the olive oil, and as much as brings forth the earth, and upon the men, and upon the cattle, and upon all the",
+      "english_translation": "And I will bring the broadsword upon the land, and upon the mountains, and upon the grain, and upon the wine, and upon the olive oil, and as much as brings forth the earth, and upon the men, and upon the cattle, and upon all the toils of their hands.",
       "morphology": [
         {
           "surface_form": "και",
@@ -896,44 +896,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:11) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:11) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:11) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:11) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:11) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:11) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:11) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:11) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:11) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:11) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -944,7 +944,7 @@
       "greek_reference": "Ἀγγαῖος 1:12",
       "verse_anchor": "Hag.1.12",
       "greek_text": "και ἤκουσε Ζοροβἄβελ ο του Σαλαθἴηλ εκ φυλἤς Ιὅυδα και Ιησὅυς ο του Ιωσεδ εκ ο ιερε υς ο μεγας και παντες οι καταλοιποι του λαου της φων ης κυριου του θεου αυτων και των λογων του Αγγα ιου του προφ ητου καθὅτι εχαπἔστειλεν αυτὅν κὔριος ο θἔος αυτὤν προς αυτὅυς και εφοβἤθη ο λἄος απὅ προσὤπου κυριου",
-      "english_translation": "toils of their hands. And they heard (Zerubbabel the son of Shealtiel, from out of the tribe of Judah, and Joshua the son of Josedech, the priest great, and all the rest of the people), the voice of the their God, and the words of Haggai the prophet, in so far as what sent him the their God for them. And feared the people from in front",
+      "english_translation": "And they heard (Zerubbabel the son of Shealtiel, from out of the tribe of Judah, and Joshua the son of Josedech, the priest great, and all the rest of the people), the voice of the their God, and the words of Haggai the prophet, in so far as what sent him the their God for them. And feared the people from in front of the.",
       "morphology": [
         {
           "surface_form": "και",
@@ -981,44 +981,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:12) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:12) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:12) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:12) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:12) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:12) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:12) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:12) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:12) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:12) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1029,7 +1029,7 @@
       "greek_reference": "Ἀγγαῖος 1:13",
       "verse_anchor": "Hag.1.13",
       "greek_text": "και ειπεν Αγγα ιος ο ἄγγελος κυρἴου εν αγγἔλοις κυρἴου ἔιπον τω λαω εγω ειμι μεθ' υμ ων λεγει κυριος",
-      "english_translation": "of the. And said Haggai the messenger of the among the messengers of the, Say to the",
+      "english_translation": "And said Haggai the messenger of the among the messengers of the, Say to the people!",
       "morphology": [
         {
           "surface_form": "και",
@@ -1066,44 +1066,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:13) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:13) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:13) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:13) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:13) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:13) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:13) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:13) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:13) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:13) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1114,7 +1114,7 @@
       "greek_reference": "Ἀγγαῖος 1:14",
       "verse_anchor": "Hag.1.14",
       "greek_text": "και εχἤγειρε κὔριος το πνἔυμα Ζοροβἄβελ του Σαλαθι ηλ εκ φυλ ης Ιουδα και το πνευμα Ιησου του Ιωσεδ εκ του ιερ εως του μεγ αλου και το πνἔυμα των καταλὅιπων του λαὅυ και εισἤλθον και εποιουν τα ἔργα εν τω οικω κυριου παντοκρ ατορος θεου αυτων",
-      "english_translation": "people! I am with you, says the. And the awakened the spirit of Zerubbabel, the son of Shealtiel, from out of the tribe of Judah, and the spirit of Joshua the son of Josedech, the priest great, and the spirit of the rest of the people; and they entered and did the works in the house of the almighty,",
+      "english_translation": "I am with you, says the. And the awakened the spirit of Zerubbabel, the son of Shealtiel, from out of the tribe of Judah, and the spirit of Joshua the son of Josedech, the priest great, and the spirit of the rest of the people; and they entered and did the works in the house of the almighty,",
       "morphology": [
         {
           "surface_form": "και",
@@ -1151,44 +1151,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:14) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:14) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:14) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:14) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:14) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:14) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:14) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:14) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:14) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:14) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1236,44 +1236,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:15) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:15) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:15) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:15) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:15) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:15) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:15) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:15) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:15) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 1:15) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1321,44 +1321,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1406,44 +1406,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1491,44 +1491,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1576,44 +1576,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1661,44 +1661,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1746,44 +1746,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1831,44 +1831,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1916,44 +1916,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1964,7 +1964,7 @@
       "greek_reference": "Ἀγγαῖος 2:9",
       "verse_anchor": "Hag.2.9",
       "greek_text": "δἴα τὅυτο ζω εγὤ λἔγει κὔριος των δυναμεων ο θεος Ισρα ηλ δι οτι Μω αβ ως Σοδομα ἔσται και υιὅι Αμμὤν ως Γὅμορρα και Δαμασκὅς εκλελειμμ ενη και ως θημων ια αλος εις τον αἴωνα και οι κατἄλοιποι λαὅυ μου διαρπὤνται αυτους και οι καταλοιποι ἔθνους μου κληρονομ ησουσιν αυτους",
-      "english_translation": "On account of this, as I live, says the of the forces, the God of Israel, that Moab as Sodom will be, and the sons of Ammon as Gomorrah, and Damascus having ceased. And it will be as a heap of salt into the eon. And the remnants of my people shall plunder them, and the remnants of my nation shall inherit",
+      "english_translation": "On account of this, as I live, says the of the forces, the God of Israel, that Moab as Sodom will be, and the sons of Ammon as Gomorrah, and Damascus having ceased. And it will be as a heap of salt into the eon. And the remnants of my people shall plunder them, and the remnants of my nation shall inherit them.",
       "morphology": [
         {
           "surface_form": "δἴα",
@@ -2001,44 +2001,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2049,7 +2049,7 @@
       "greek_reference": "Ἀγγαῖος 2:10",
       "verse_anchor": "Hag.2.10",
       "greek_text": "αυτη αυτοις αντι της ὔβρεως αυτὤν δι οτι ωνε ιδισαν και εμεγαλ υνθησαν επι κυριον τον παντοκρἄτορα των δυναμεων Ι Σ",
-      "english_translation": "them. This is to them for their insolence, for they berated and magnified themselves over the - of the forces.",
+      "english_translation": "This is to them for their insolence, for they berated and magnified themselves over the - of the forces.",
       "morphology": [
         {
           "surface_form": "αυτη",
@@ -2086,44 +2086,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2134,7 +2134,7 @@
       "greek_reference": "Ἀγγαῖος 2:11",
       "verse_anchor": "Hag.2.11",
       "greek_text": "επιφανἤσεται κὔριος επ αυτὅυς και εχολοθρευσει παντας τους θεους των εθνων της",
-      "english_translation": "almighty. The shall appear against them, and he shall utterly destroy all the gods of the nations of the",
+      "english_translation": "almighty. The shall appear against them, and he shall utterly destroy all the gods of the nations of",
       "morphology": [
         {
           "surface_form": "επιφανἤσεται",
@@ -2171,44 +2171,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:11) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:11) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:11) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:11) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:11) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:11) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:11) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:11) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:11) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:11) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2219,7 +2219,7 @@
       "greek_reference": "Ἀγγαῖος 2:12",
       "verse_anchor": "Hag.2.12",
       "greek_text": "και υμἔις Αιθἴοπες τραυματἴαι ρομφἄιας μου εστε",
-      "english_translation": "And you, O Ethiopians, [2slain 4broadsword",
+      "english_translation": "And you, O Ethiopians, slain broadsword of my are.",
       "morphology": [
         {
           "surface_form": "και",
@@ -2256,44 +2256,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:12) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:12) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:12) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:12) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:12) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:12) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:12) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:12) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:12) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:12) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2304,7 +2304,7 @@
       "greek_reference": "Ἀγγαῖος 2:13",
       "verse_anchor": "Hag.2.13",
       "greek_text": "και εκτενει την ξειρα αυτου επἴ βορρἄν και απολἔι τον Ασσὔριον και θησει την Νινευ+ εις αφανισμ ον ἄνυδρον ως ἔρημον",
-      "english_translation": "3of my 1are]. And he will stretch out his hand against the north, and will destroy the Assyrian, and will establish Nineveh for extinction a waterless, as",
+      "english_translation": "And he will stretch out his hand against the north, and will destroy the Assyrian, and will establish Nineveh for extinction a waterless, as a wilderness.",
       "morphology": [
         {
           "surface_form": "και",
@@ -2341,44 +2341,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:13) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:13) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:13) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:13) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:13) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:13) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:13) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:13) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:13) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:13) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2389,7 +2389,7 @@
       "greek_reference": "Ἀγγαῖος 2:14",
       "verse_anchor": "Hag.2.14",
       "greek_text": "και νεμησονται εν μεσω αυτης πὅιμνια και πἄντα τα θηρἴα της γης και ξαμαιλ εοντες και εξινοι εν τοις φατν ωμασιν αυτης κοιτασθ ησονται και θηρια φων ησει εν τοις διορυγμασιν αυτης και κορακες εν τοις πυλ ωσιν αυτης δι οτι κεδρος το αναστημα αυτης",
-      "english_translation": "a wilderness. And shall feed in the midst of her flocks, even all the wild beasts of the earth, and chameleons; and hedgehogs in her fretwork shall make a bed; and wild beasts sound out loud in her ditches; and crows in her gatehouses;",
+      "english_translation": "And shall feed in the midst of her flocks, even all the wild beasts of the earth, and chameleons; and hedgehogs in her fretwork shall make a bed; and wild beasts sound out loud in her ditches; and crows in her gatehouses; for was as the cedar her height.",
       "morphology": [
         {
           "surface_form": "και",
@@ -2426,44 +2426,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:14) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:14) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:14) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:14) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:14) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:14) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:14) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:14) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:14) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:14) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2474,7 +2474,7 @@
       "greek_reference": "Ἀγγαῖος 2:15",
       "verse_anchor": "Hag.2.15",
       "greek_text": "ἄυτηη πολιςη φαυλ ιστριαη κατοικουσα επ' ελπ ιδιη λεγουσα εν τη καρδ ια αυτης εγω ειμι και ουκ εστι μετ εμε ἔτι πως εγενηθη εις αφανισμ ον νομη θηριων πας ο διαπορευ ομενος δι' αυτης συριἔι και κινἤσει τας ξἔιρας αυτὅυ",
-      "english_translation": "for was as the cedar her height. This is the city heedless dwelling upon hope, who says in her heart, I am, and there is not after me any longer. O how it was for extinction – a pasture of wild beasts. Every one traveling through her shall whistle and shall shake his hands.",
+      "english_translation": "This is the city heedless dwelling upon hope, who says in her heart, I am, and there is not after me any longer. O how it was for extinction – a pasture of wild beasts. Every one traveling through her shall whistle and shall shake his hands.",
       "morphology": [
         {
           "surface_form": "ἄυτηη",
@@ -2511,44 +2511,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:15) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:15) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:15) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:15) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:15) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:15) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:15) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:15) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:15) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 2:15) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2559,7 +2559,7 @@
       "greek_reference": "Ἀγγαῖος 3:1",
       "verse_anchor": "Hag.3.1",
       "greek_text": "ω η επιφαν ης και απολελυτρωμ ενη πὅλιςη περιστερἄ",
-      "english_translation": "O the prominent and having been ransomed",
+      "english_translation": "O the prominent and having been ransomed city, the dove.",
       "morphology": [
         {
           "surface_form": "επιφαν",
@@ -2596,44 +2596,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2644,7 +2644,7 @@
       "greek_reference": "Ἀγγαῖος 3:2",
       "verse_anchor": "Hag.3.2",
       "greek_text": "ουκ εισἤκουσε φωνἤς σου ουκ εδεχατο παιδειαν επι τω κυριω ουκ επεπὅιθει και προς τον θἔον αυτἤς ουκ ηγγισεν",
-      "english_translation": "city, the dove. She listened not to your voice; she did not take instruction; upon the she had not relied, and to her God",
+      "english_translation": "She listened not to your voice; she did not take instruction; upon the she had not relied, and to her God she did not approach.",
       "morphology": [
         {
           "surface_form": "ουκ",
@@ -2681,44 +2681,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2729,7 +2729,7 @@
       "greek_reference": "Ἀγγαῖος 3:3",
       "verse_anchor": "Hag.3.3",
       "greek_text": "οι ἄρξοντες αυτἤς εν αυτη ως λεοντες ωρυ ομενοι οι κριται αυτης ως λυκοι",
-      "english_translation": "she did not approach. Her rulers among her are as lions roaring; her judges are as wolves",
+      "english_translation": "Her rulers among her are as lions roaring; her judges are as wolves of Arabia, they did not remain behind into the morning.",
       "morphology": [
         {
           "surface_form": "οι",
@@ -2766,44 +2766,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2814,7 +2814,7 @@
       "greek_reference": "Ἀγγαῖος 3:4",
       "verse_anchor": "Hag.3.4",
       "greek_text": "της Αραβ ιας ουξ υπελ ιποντο εις το πρω+ οι προφ ηται αυτης πνευματοφ οροι ἄνδρες καταφρονητἄι ιερἔιςαυτἤς βεβηλὅυσι τα ἄγια και ασεβο υσιν εις τον νομον",
-      "english_translation": "of Arabia, they did not remain behind into the morning. Her prophets carried by the wind are men – despisers. Her priests profane the holy things,",
+      "english_translation": "Her prophets carried by the wind are men – despisers. Her priests profane the holy things, and are impious against the law.",
       "morphology": [
         {
           "surface_form": "της",
@@ -2851,44 +2851,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2899,7 +2899,7 @@
       "greek_reference": "Ἀγγαῖος 3:5",
       "verse_anchor": "Hag.3.5",
       "greek_text": "ο δε κυριος δικαιος εν μεσω αυτης και ου μη ποιησε ι ἄδικον πρω+ πρω+ δὤσει κριμα αυτου εις φως και ουκ απεκρ υβη και ουκ ἔγνω αδικἴαν εν απαιτἤσει και ουκ εις νεικος αδικιαν γενεαν αυτης του επικαλε ισθαι παντας το ὅνομα κυριου του δουλευειν αυτω υπ ο ζυγον ἔνα",
-      "english_translation": "and are impious against the law. But the righteous is in the midst of her, and in no way shall he do an unrighteous thing. Morning by morning he executes his judgment in light, and it was not concealed; and he does not know injustice by exaction, and not by See Bos for variants. her generation, for all to call upon the name of the, to serve him under [2yoke one.",
+      "english_translation": "But the righteous is in the midst of her, and in no way shall he do an unrighteous thing. Morning by morning he executes his judgment in light, and it was not concealed; and he does not know injustice by exaction, and not by See Bos for variants. her generation, for all to call upon the name of the, to serve him under yoke one.",
       "morphology": [
         {
           "surface_form": "δε",
@@ -2936,44 +2936,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2984,7 +2984,7 @@
       "greek_reference": "Ἀγγαῖος 3:6",
       "verse_anchor": "Hag.3.6",
       "greek_text": "κατεσπασα υπερηφ ανους ηφαν ισθησαν γων ιαι αυτων εχερημωσω τας οδους αυτων το παρ απαν του μη διοδε υειν εχελιπον αι πολεις αυτων δι α το μηδ ενα υπἄρξειν μηδἔ κατοικἔιν",
-      "english_translation": "3altercation 1injustice]. I tore down the proud; were obliterated their corners; I shall make quite desolate their ways thoroughly so as to not travel through; vanished their cities by reason of no one",
+      "english_translation": "altercation injustice. I tore down the proud; were obliterated their corners; I shall make quite desolate their ways thoroughly so as to not travel through; vanished their cities by reason of no one existing nor dwelling.",
       "morphology": [
         {
           "surface_form": "κατεσπασα",
@@ -3021,44 +3021,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3069,7 +3069,7 @@
       "greek_reference": "Ἀγγαῖος 3:7",
       "verse_anchor": "Hag.3.7",
       "greek_text": "ἔιπα πλην φοβε ισθε με και δεχασθε παιδειαν και ου μη εχολοθρευθ ητε εχ οφθαλμ ων αυτης παντα οσα εχεδικησα επ' αυτην ετοιμαζου ὅρθρισον δι εφθαρται πασαη επιφυλλ ις αυτων",
-      "english_translation": "existing nor dwelling. I said, Furthermore fear me, and receive instruction! and in no way should you be utterly destroyed from out of her eyes for all as much vengeance as I brought upon her. Prepare! Rise early! has been ruined All their gleaning.",
+      "english_translation": "I said, Furthermore fear me, and receive instruction! and in no way should you be utterly destroyed from out of her eyes for all as much vengeance as I brought upon her. Prepare! Rise early! has been ruined All their gleaning.",
       "morphology": [
         {
           "surface_form": "ἔιπα",
@@ -3106,44 +3106,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3191,44 +3191,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3239,7 +3239,7 @@
       "greek_reference": "Ἀγγαῖος 3:9",
       "verse_anchor": "Hag.3.9",
       "greek_text": "ὅτι τὅτε μεταστρἔψω επἴ λαὅυς γλὤσσαν εις",
-      "english_translation": "For then I will transfer upon peoples a language for",
+      "english_translation": "For then I will transfer upon peoples a language",
       "morphology": [
         {
           "surface_form": "ὅτι",
@@ -3276,44 +3276,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3361,44 +3361,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3446,44 +3446,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:11) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:11) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:11) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:11) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:11) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:11) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:11) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:11) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:11) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:11) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3494,7 +3494,7 @@
       "greek_reference": "Ἀγγαῖος 3:12",
       "verse_anchor": "Hag.3.12",
       "greek_text": "και υπολε ιψομαι εν σοι λαον πρα=ν και ταπεινὅν και ευλαβηθἤσονται απὅ του ονὅματος κυριου",
-      "english_translation": "And I will leave behind among you a people gentle and humble, and they shall show reverence at the name",
+      "english_translation": "And I will leave behind among you a people gentle and humble, and they shall show reverence at the name of the.",
       "morphology": [
         {
           "surface_form": "και",
@@ -3531,44 +3531,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:12) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:12) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:12) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:12) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:12) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:12) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:12) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:12) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:12) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:12) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3579,7 +3579,7 @@
       "greek_reference": "Ἀγγαῖος 3:13",
       "verse_anchor": "Hag.3.13",
       "greek_text": "οι καταλοιποι του Ισρα ηλ και ου ποἴησουσιν αδικἴαν και ου λαλἤσουσι ματαια και ου μη ευρεθη εν τω στὅματι αυτὤν γλὤσσα δολἴα δἴοτιαυτὅι νεμἤσονται και κοιτασθ ησονται και ουκ εσται ο εκφοβ ων αυτο υς",
-      "english_translation": "of the. The remnant of Israel, even they shall not commit iniquity, and they shall not speak vanity, and in no way should there be found in their mouth tongue a deceitful; for they shall feed, and shall lay in bed, and there will not be one frightening",
+      "english_translation": "The remnant of Israel, even they shall not commit iniquity, and they shall not speak vanity, and in no way should there be found in their mouth tongue a deceitful; for they shall feed, and shall lay in bed, and there will not be one frightening them.",
       "morphology": [
         {
           "surface_form": "οι",
@@ -3616,44 +3616,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:13) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:13) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:13) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:13) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:13) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:13) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:13) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:13) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:13) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:13) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3664,7 +3664,7 @@
       "greek_reference": "Ἀγγαῖος 3:14",
       "verse_anchor": "Hag.3.14",
       "greek_text": "ξαιρε θυγατερ Σιων κηρυσσε θυγατερ Ιερουσαλ ημ ευφρα ινου και κατατ ερπου εχ ὅλης της καρδ ιας σου θυγατερ Ιερουσαλ ημ",
-      "english_translation": "them. Rejoice, O daughter of Zion! Proclaim, O daughter of Jerusalem! Be glad and delight yourself from out of entire heart your, O daughter of Jerusalem!",
+      "english_translation": "Rejoice, O daughter of Zion! Proclaim, O daughter of Jerusalem! Be glad and delight yourself from out of entire heart your, O daughter of Jerusalem!",
       "morphology": [
         {
           "surface_form": "ξαιρε",
@@ -3701,44 +3701,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:14) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:14) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:14) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:14) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:14) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:14) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:14) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:14) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:14) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:14) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3749,7 +3749,7 @@
       "greek_reference": "Ἀγγαῖος 3:15",
       "verse_anchor": "Hag.3.15",
       "greek_text": "περιειλε κυριος τα αδικηματ α σου λελυτρωτα ι σε εκ ξειρος εξθρων σου βασιλε υς Ισρα ηλ κὔριος εν μἔσω σου ουκ ὅψει κακἄ ουκετι",
-      "english_translation": "The removed your offences. He has ransomed you from out of the hand of your enemies. The king of Israel – the in the midst of you; you shall not see bad things",
+      "english_translation": "The removed your offences. He has ransomed you from out of the hand of your enemies. The king of Israel – the in the midst of you; you shall not see bad things any longer.",
       "morphology": [
         {
           "surface_form": "περιειλε",
@@ -3786,44 +3786,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:15) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:15) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:15) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:15) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:15) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:15) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:15) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:15) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:15) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:15) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3834,7 +3834,7 @@
       "greek_reference": "Ἀγγαῖος 3:16",
       "verse_anchor": "Hag.3.16",
       "greek_text": "εν τω καιρω εκεινω ερει κυριος τη Ιερουσαλἤμ θἄρσει Σἴων μη παρἔισθωσαν",
-      "english_translation": "any longer. In that time the shall say to Jerusalem, Be of courage, O Zion, do not neglect",
+      "english_translation": "In that time the shall say to Jerusalem, Be of courage, O Zion, do not neglect your hands!",
       "morphology": [
         {
           "surface_form": "εν",
@@ -3871,44 +3871,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:16) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:16) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:16) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:16) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:16) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:16) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:16) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:16) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:16) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:16) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3919,7 +3919,7 @@
       "greek_reference": "Ἀγγαῖος 3:17",
       "verse_anchor": "Hag.3.17",
       "greek_text": "κυριος ο θεος σου εν σοι ο δυνατ ος ςωσει σε επαχει επἴ σε ευφροσὔνην και καινιἔι σε εν τη αγαπ ησει αυτου και ευφρανθ ησεται επι σοι εν τἔρψει ως εν ημἔρα εορτἤς",
-      "english_translation": "your hands! The your God among you. The mighty one shall deliver you. He shall bring upon you gladness, and shall revive you in his affection, and shall be glad over you with",
+      "english_translation": "The your God among you. The mighty one shall deliver you. He shall bring upon you gladness, and shall revive you in his affection, and shall be glad over you with delight as in the day of the holiday feast.",
       "morphology": [
         {
           "surface_form": "κυριος",
@@ -3956,44 +3956,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:17) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:17) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:17) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:17) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:17) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:17) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:17) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:17) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:17) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:17) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -4004,7 +4004,7 @@
       "greek_reference": "Ἀγγαῖος 3:18",
       "verse_anchor": "Hag.3.18",
       "greek_text": "και συν αχω τους συντετριμμ ενους σου ουα ι τις ἔλαβεν επ' αυτἤν ονειδισμὅν",
-      "english_translation": "delight as in the day of the holiday feast. And I will gather the ones of you having been broken. Woe,",
+      "english_translation": "And I will gather the ones of you having been broken. Woe, any taken upon her scorning.",
       "morphology": [
         {
           "surface_form": "και",
@@ -4041,44 +4041,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:18) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:18) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:18) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:18) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:18) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:18) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:18) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:18) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:18) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:18) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -4089,7 +4089,7 @@
       "greek_reference": "Ἀγγαῖος 3:19",
       "verse_anchor": "Hag.3.19",
       "greek_text": "ιδὅυ εγὤ ποιω εν σοι ἔνεκἔν σου εν τω καιρω εκεινω και σὤσω την εκπεπιεσμἔνην και την απωσμ ενην εισδεχομαι και θησομαι αυτὅυς εις κἄυξημα και ονομαστὅυς εν πἄση τη γη",
-      "english_translation": "any taken upon her scorning. Behold, I will act among you, because of you in that time; and I will deliver her having been pressured, and her having been thrust away will take, and will establish them for boasting and fame in all the",
+      "english_translation": "Behold, I will act among you, because of you in that time; and I will deliver her having been pressured, and her having been thrust away will take, and will establish them for boasting and fame in all the earth.",
       "morphology": [
         {
           "surface_form": "ιδὅυ",
@@ -4126,44 +4126,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:19) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:19) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:19) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:19) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:19) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:19) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:19) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:19) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:19) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:19) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -4174,7 +4174,7 @@
       "greek_reference": "Ἀγγαῖος 3:20",
       "verse_anchor": "Hag.3.20",
       "greek_text": "και καταισξυνθ ησονται εν τω καιρὤ εκἔινω ὅταν καλὤς υμἴν ποἴησω και εν τω καιρω ὅταν εισδεχομαι υμ ας δι οτιδωσω υμ ας ονομαστο υς και εις καυξημα εν πασι τοιςλαο ις της γης εν τω επιστρ εφειν με την αιξμαλως ιαν υμ ων ενωπιον υμ ων λεγεικυριος Ι Σ",
-      "english_translation": "earth. And their enemies shall be disgraced in that time, whenever well with you I should do, and in the time whenever I should take you in. For I will make you famous and for boasting among all the peoples of the earth, in my returning your captivity before your eyes, says the.",
+      "english_translation": "And their enemies shall be disgraced in that time, whenever well with you I should do, and in the time whenever I should take you in. For I will make you famous and for boasting among all the peoples of the earth, in my returning your captivity before your eyes, says the.",
       "morphology": [
         {
           "surface_form": "και",
@@ -4211,44 +4211,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:20) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:20) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:20) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:20) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:20) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:20) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:20) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:20) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:20) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Haggai 3:20) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",

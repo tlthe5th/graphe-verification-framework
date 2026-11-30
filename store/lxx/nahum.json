@@ -9,7 +9,7 @@
       "greek_reference": "Ναούμ 1:1",
       "verse_anchor": "Nah.1.1",
       "greek_text": "λημμα Νινευ+ βιβλιον ὅρασεως Ναο υμ του Ελκεσα ιου",
-      "english_translation": "The concern for Nineveh. The scroll of the vision",
+      "english_translation": "The concern for Nineveh. The scroll of the vision of Nahum the Elkoshite.",
       "morphology": [
         {
           "surface_form": "λημμα",
@@ -46,44 +46,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -94,7 +94,7 @@
       "greek_reference": "Ναούμ 1:2",
       "verse_anchor": "Nah.1.2",
       "greek_text": "θεος ζηλωτ ης και εκδικων κυριος εκδικων κυριος μετα θυμου εκδικων κυριος τους υπεναντ ιους αυτου και εχαιρων αυτος τους εξθρους αυτου",
-      "english_translation": "of Nahum the Elkoshite. God is jealous, and the is punishing; the is punishing with rage. The is punishing his adversaries, and",
+      "english_translation": "God is jealous, and the is punishing; the is punishing with rage. The is punishing his adversaries, and lifting away himself of his enemies.",
       "morphology": [
         {
           "surface_form": "θεος",
@@ -131,44 +131,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -179,7 +179,7 @@
       "greek_reference": "Ναούμ 1:3",
       "verse_anchor": "Nah.1.3",
       "greek_text": "κυριος μακρὅθυμος και μεγἄληη ισξὔς αυτὅυ και αθωον ουκ αθω ωσει κυριος εν συντελε ια και εν συσσεισμ ω η οδος αυτου και νεφἔλαι κονιορτὅς ποδὤν αυτὅυ",
-      "english_translation": "lifting away himself of his enemies. The is lenient, and great is his strength, and one as innocent will not acquit the. is by consummation and by a rumbling His way, and",
+      "english_translation": "The is lenient, and great is his strength, and one as innocent will not acquit the. is by consummation and by a rumbling His way, and the clouds",
       "morphology": [
         {
           "surface_form": "κυριος",
@@ -216,44 +216,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -264,7 +264,7 @@
       "greek_reference": "Ναούμ 1:4",
       "verse_anchor": "Nah.1.4",
       "greek_text": "απειλὤν θαλ ασση και χηρα ινων αυτην και παντας τους ποταμο υς εχερημὤν ωλιγὤθηη Βασανἴτις και ο Κ αρμηλος και τα εχανθουντα του Λιβ ανου εχελιπε",
-      "english_translation": "the clouds are the dust of his feet; pressing together the sea, and drying it, and all the rivers making quite desolate. are lessened Bashan and Carmel, and the blossoming of Lebanon",
+      "english_translation": "are the dust of his feet; pressing together the sea, and drying it, and all the rivers making quite desolate. are lessened Bashan and Carmel, and the blossoming of Lebanon failed.",
       "morphology": [
         {
           "surface_form": "απειλὤν",
@@ -301,44 +301,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -349,7 +349,7 @@
       "greek_reference": "Ναούμ 1:5",
       "verse_anchor": "Nah.1.5",
       "greek_text": "τα ὅρη εσεισθησαν απ' αυτου και οι βουνὅι εσαλἔυθησαν και ανεστἄληη γη απ ο προς ωπου αυτου η ςυμπασα και παντες οι κατοικουντες εν αυτη",
-      "english_translation": "failed. The mountains shake from him, and the hills are shaken. And rises upwards the earth from his presence – the whole, and all",
+      "english_translation": "The mountains shake from him, and the hills are shaken. And rises upwards the earth from his presence – the whole, and all the ones dwelling in it.",
       "morphology": [
         {
           "surface_form": "τα",
@@ -386,44 +386,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -434,7 +434,7 @@
       "greek_reference": "Ναούμ 1:6",
       "verse_anchor": "Nah.1.6",
       "greek_text": "απ ο προς ωπου οργης αυτου τις υποστ ησεται και τις αντιστησεται εν οργη θυμου αυτου ο θυμ ος αυτου τηκει αρξἄς και αι πἔτραι διεθρὔβησαν απ' αυτὅυ",
-      "english_translation": "the ones dwelling in it. From in front of his anger who shall stand? And who shall withstand in the anger of his rage? His rage melts away sovereignties, and the rocks are broken because of him.",
+      "english_translation": "From in front of his anger who shall stand? And who shall withstand in the anger of his rage? His rage melts away sovereignties, and the rocks are broken because of him.",
       "morphology": [
         {
           "surface_form": "απ",
@@ -471,44 +471,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -519,7 +519,7 @@
       "greek_reference": "Ναούμ 1:7",
       "verse_anchor": "Nah.1.7",
       "greek_text": "ξρηστ ος κυριος τοις υπομ ενουσιν αυτον εν ημ ερα θλιψεως και γινωσκων τους ευλαβουμ ενους αυτὅν",
-      "english_translation": "Gracious is the to the ones waiting on him in a day of affliction; and he is knowing the ones venerating",
+      "english_translation": "Gracious is the to the ones waiting on him in a day of affliction; and he is knowing the ones venerating him.",
       "morphology": [
         {
           "surface_form": "ξρηστ",
@@ -556,44 +556,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -604,7 +604,7 @@
       "greek_reference": "Ναούμ 1:8",
       "verse_anchor": "Nah.1.8",
       "greek_text": "και εν κατακλυσμὤ πορἔιας συντἔλειαν ποιησεται τους επεγειρομ ενους και τους εξθρους αυτου δι ωχεται σκ οτος",
-      "english_translation": "him. And by a flood coursing a consummation he shall execute of the ones rousing up; and",
+      "english_translation": "And by a flood coursing a consummation he shall execute of the ones rousing up; and his enemies shall pursue darkness.",
       "morphology": [
         {
           "surface_form": "και",
@@ -641,44 +641,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -689,7 +689,7 @@
       "greek_reference": "Ναούμ 1:9",
       "verse_anchor": "Nah.1.9",
       "greek_text": "τι λογιζεσθε επι τον κυριονσυντ ελειαν αυτος ποἴησεται ουκ εκδικἤσει δις επἴ το αυτὅ εν θλιψει",
-      "english_translation": "his enemies shall pursue darkness. What do you devise against the? a consummation He himself will make. He will not punish twice for the same thing",
+      "english_translation": "What do you devise against the? a consummation He himself will make. He will not punish twice for the same thing with affliction.",
       "morphology": [
         {
           "surface_form": "τι",
@@ -726,44 +726,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -774,7 +774,7 @@
       "greek_reference": "Ναούμ 1:10",
       "verse_anchor": "Nah.1.10",
       "greek_text": "οτι ἔως θεμελ ιου αυτου ξερσωθ ησεται και ως σμ ιλαχ περιπλεκ ομενη βρωθ ησεται και ως καλ αμη χηρανθ ησεται μεστη",
-      "english_translation": "with affliction. For the enemy unto his foundation will be made barren, and as a yew tree being twisted he shall be devoured, and as stubble he shall be dried up",
+      "english_translation": "For the enemy unto his foundation will be made barren, and as a yew tree being twisted he shall be devoured, and as stubble he shall be dried up full.",
       "morphology": [
         {
           "surface_form": "οτι",
@@ -811,44 +811,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -859,7 +859,7 @@
       "greek_reference": "Ναούμ 1:11",
       "verse_anchor": "Nah.1.11",
       "greek_text": "εκ σου εχελευσεται λογισμ ος κατα του κυριου πονηρ α βουλευ ομενος εναντια",
-      "english_translation": "full. From out of you shall come forth a device against the, wicked things planning adverse to him.",
+      "english_translation": "From out of you shall come forth a device against the, wicked things planning adverse to him.",
       "morphology": [
         {
           "surface_form": "εκ",
@@ -896,44 +896,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:11) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:11) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:11) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:11) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:11) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:11) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:11) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:11) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:11) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:11) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -944,7 +944,7 @@
       "greek_reference": "Ναούμ 1:12",
       "verse_anchor": "Nah.1.12",
       "greek_text": "ταδε λεγει κυριος καταρξ ων υδατων πολλ ων και ὅυτως διασταλἤσονται καιη ακὅη σου ουκ ενακουσθ ησεται ἔτι",
-      "english_translation": "Thus says the who rules many waters; And so they shall be drawn apart, and the report of you",
+      "english_translation": "Thus says the who rules many waters; And so they shall be drawn apart, and the report of you shall not be listened to attentively any longer.",
       "morphology": [
         {
           "surface_form": "ταδε",
@@ -981,44 +981,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:12) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:12) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:12) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:12) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:12) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:12) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:12) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:12) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:12) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:12) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1029,7 +1029,7 @@
       "greek_reference": "Ναούμ 1:13",
       "verse_anchor": "Nah.1.13",
       "greek_text": "και νυν συντρἴψω την ρἄβδον αυτὅυ απὅ σου και τους δεσμὅυς διαρρἤχω",
-      "english_translation": "shall not be listened to attentively any longer. And now I will break his rod from you, and the bonds",
+      "english_translation": "And now I will break his rod from you, and the bonds",
       "morphology": [
         {
           "surface_form": "και",
@@ -1066,44 +1066,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:13) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:13) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:13) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:13) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:13) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:13) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:13) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:13) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:13) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:13) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1151,44 +1151,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:14) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:14) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:14) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:14) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:14) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:14) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:14) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:14) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:14) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:14) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1236,44 +1236,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:15) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:15) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:15) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:15) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:15) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:15) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:15) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:15) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:15) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 1:15) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1321,44 +1321,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1406,44 +1406,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1454,7 +1454,7 @@
       "greek_reference": "Ναούμ 2:3",
       "verse_anchor": "Nah.2.3",
       "greek_text": "ὅπλα δυναστε ιας αυτου εχ ανθρ ωπων ἄνδρας δυνατὅυς εμπἄιζοντας εν πυρἴ αι ηνἴαι των αρμ ατων αυτων εν ημ ερα ετοιμας ιας αυτου και οι ιππἔις θορυβηθἤσονται",
-      "english_translation": "The weapons of his command from out of men men are mighty mocking with fire. The reins of their chariots in the day of his preparation, and the",
+      "english_translation": "The weapons of his command from out of men men are mighty mocking with fire. The reins of their chariots in the day of his preparation, and the horsemen shall be making a disruption.",
       "morphology": [
         {
           "surface_form": "ὅπλα",
@@ -1491,44 +1491,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1539,7 +1539,7 @@
       "greek_reference": "Ναούμ 2:4",
       "verse_anchor": "Nah.2.4",
       "greek_text": "εν ταις οδὅις συγξυθ ησονται τα ἄρματα και συμπλακ ησονται εν ταις πλατε ιαιςη ὅρασις αυτων ως λαμπ αδες πυρ ος και ως αστραπα ι διατρεξουσαι",
-      "english_translation": "horsemen shall be making a disruption. In the ways shall be in tumult the chariots, and shall be closely joined in the squares; the sight of them is as lamps",
+      "english_translation": "In the ways shall be in tumult the chariots, and shall be closely joined in the squares; the sight of them is as lamps of fire, and as lightnings running across.",
       "morphology": [
         {
           "surface_form": "εν",
@@ -1576,44 +1576,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1624,7 +1624,7 @@
       "greek_reference": "Ναούμ 2:5",
       "verse_anchor": "Nah.2.5",
       "greek_text": "και μνησθ ησονται οι μεγιστ ανες αυτων και φευχονται ημ ερας και ασθεν ησουσιν εν τη πορε ια αυτων και σπε υσουσιν επι τα τειξη και ετοιμασουσι τας προφυλακ ας αυτων",
-      "english_translation": "of fire, and as lightnings running across. And shall be remembering their great men, and shall flee by day. And they shall be weak in their goings, and shall hasten unto the walls, and shall prepare",
+      "english_translation": "And shall be remembering their great men, and shall flee by day. And they shall be weak in their goings, and shall hasten unto the walls, and shall prepare advance guards their.",
       "morphology": [
         {
           "surface_form": "και",
@@ -1661,44 +1661,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1709,7 +1709,7 @@
       "greek_reference": "Ναούμ 2:6",
       "verse_anchor": "Nah.2.6",
       "greek_text": "πυλαι των πολεων διηνὅιξθησαν και τα βασἴλεια δἴεπεσε",
-      "english_translation": "advance guards their. Gates of the cities",
+      "english_translation": "Gates of the cities were opened wide, and the palaces fell into ruin.",
       "morphology": [
         {
           "surface_form": "πυλαι",
@@ -1746,44 +1746,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1794,7 +1794,7 @@
       "greek_reference": "Ναούμ 2:7",
       "verse_anchor": "Nah.2.7",
       "greek_text": "καιη υπ οστασις απεκαλ υφθη και ἄυτη ανεβαινε και αι δουλαι αυτης ἤγοντο καθ ως περιστερα ι φθεγγ ομεναι εν καρδ ιαις αυτων",
-      "english_translation": "were opened wide, and the palaces fell into ruin. And the support was uncovered, and she ascended. And her bondwomen were led away as doves,",
+      "english_translation": "And the support was uncovered, and she ascended. And her bondwomen were led away as doves, uttering sounds in their hearts.",
       "morphology": [
         {
           "surface_form": "καιη",
@@ -1831,44 +1831,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1879,7 +1879,7 @@
       "greek_reference": "Ναούμ 2:8",
       "verse_anchor": "Nah.2.8",
       "greek_text": "και Νινευ+ ως κολυμβ ηθρα ὔδατος τα ὔδατα αυτἤς και",
-      "english_translation": "uttering sounds in their hearts. And Nineveh – are as a pool of water her waters. And",
+      "english_translation": "And Nineveh – are as a pool of water her waters. And the one paying attention.",
       "morphology": [
         {
           "surface_form": "και",
@@ -1916,44 +1916,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -1964,7 +1964,7 @@
       "greek_reference": "Ναούμ 2:9",
       "verse_anchor": "Nah.2.9",
       "greek_text": "δι ηρπαζον το αργ υριον δἴηρπαζον το ξρυσἴον και ουκ ην πἔρας του κοσμου αυτης βεβ αρυνται υπ ερ παντα τα σκἔυη τα επιθυμητἄ αυτἤς",
-      "english_translation": "the one paying attention. They plundered the silver. They plundered the gold. And there was not a limit to her decoration. They have been weighed down by all",
+      "english_translation": "They plundered the silver. They plundered the gold. And there was not a limit to her decoration. They have been weighed down by all",
       "morphology": [
         {
           "surface_form": "δι",
@@ -2001,44 +2001,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2086,44 +2086,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2134,7 +2134,7 @@
       "greek_reference": "Ναούμ 2:11",
       "verse_anchor": "Nah.2.11",
       "greek_text": "που ἔστι το κατοικητἤριον των λἔοντων καιη νομη η ουσα τοις σκ υμνοις που επορἔυθη λἔων του εισελθἔιν εκἔι σκὔμνος λεοντος και ουκ ην ο εκφοβ ων",
-      "english_translation": "Where is the home of the lions, and the pasture, the one being to the cubs? Where go did the lion, for [3to enter 4there 2cub",
+      "english_translation": "Where is the home of the lions, and the pasture, the one being to the cubs? Where go did the lion, for to enter there cub the lion, and there was not the one frightening?",
       "morphology": [
         {
           "surface_form": "που",
@@ -2171,44 +2171,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:11) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:11) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:11) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:11) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:11) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:11) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:11) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:11) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:11) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:11) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2219,7 +2219,7 @@
       "greek_reference": "Ναούμ 2:12",
       "verse_anchor": "Nah.2.12",
       "greek_text": "λεων ἤρπασε τα ικανἄ τοις σκὔμνοις αυτὅυ και απ επνιχε τοις λεουσιν αυτου και ἔπλησε θηρας νοσσι αν αυτου και το κατοικητ ηριον αυτου αρπαγ ης",
-      "english_translation": "the lion], and there was not the one frightening? The lion seized by force the things fit for his cubs, and choked prey for his young lions, and filled with game his nest, and his home",
+      "english_translation": "The lion seized by force the things fit for his cubs, and choked prey for his young lions, and filled with game his nest, and his home of things of seizure.",
       "morphology": [
         {
           "surface_form": "λεων",
@@ -2256,44 +2256,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:12) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:12) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:12) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:12) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:12) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:12) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:12) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:12) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:12) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:12) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2304,7 +2304,7 @@
       "greek_reference": "Ναούμ 2:13",
       "verse_anchor": "Nah.2.13",
       "greek_text": "ιδου εγω επι σε λεγει κυριος παντοκρ ατωρ και εκκα υσω εν καπν ω πληθ ος σου και τους λεοντας σου καταφ αγεται ρομφα ια και εχολοθρευσω εκ της γης την θἤραν σου και ου μη ακουσθἤ ἔτι τα ἔργα σου μαξαιρα",
-      "english_translation": "of things of seizure. Behold, I am against you, says the almighty. And I will burn away in smoke multitude your, and your lions I will devour by the broadsword. And I will utterly destroy from out of the land your game, and in no way should be heard of yet your works. - sword.",
+      "english_translation": "Behold, I am against you, says the almighty. And I will burn away in smoke multitude your, and your lions I will devour by the broadsword. And I will utterly destroy from out of the land your game, and in no way should be heard of yet your works. - sword.",
       "morphology": [
         {
           "surface_form": "ιδου",
@@ -2341,44 +2341,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:13) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:13) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:13) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:13) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:13) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:13) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:13) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:13) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:13) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 2:13) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2389,7 +2389,7 @@
       "greek_reference": "Ναούμ 3:1",
       "verse_anchor": "Nah.3.1",
       "greek_text": "ω πὅλις αιμἄτων ὅλη ψευδἤς αδικἴας πλἤρης ου ψηλαφηθ ησεται θηρα",
-      "english_translation": "O city of blood, entirely false, of iniquity full –",
+      "english_translation": "O city of blood, entirely false, of iniquity full – shall not be handled the game.",
       "morphology": [
         {
           "surface_form": "πὅλις",
@@ -2426,44 +2426,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:1) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:1) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:1) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:1) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:1) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:1) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:1) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:1) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:1) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:1) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2474,7 +2474,7 @@
       "greek_reference": "Ναούμ 3:2",
       "verse_anchor": "Nah.3.2",
       "greek_text": "φωνη μαστ ιγων",
-      "english_translation": "shall not be handled the game. The sound of whips,",
+      "english_translation": "The sound of whips,",
       "morphology": [
         {
           "surface_form": "φωνη",
@@ -2503,44 +2503,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:2) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:2) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:2) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:2) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:2) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:2) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:2) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:2) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:2) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:2) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2588,44 +2588,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:3) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:3) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:3) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:3) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:3) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:3) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:3) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:3) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:3) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:3) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2636,7 +2636,7 @@
       "greek_reference": "Ναούμ 3:4",
       "verse_anchor": "Nah.3.4",
       "greek_text": "πορνη καλη και επιξαρ ης ηγουμ ενη φαρμ ακωνη πωλο υσα ἔθνη εν τη πορνε ια αυτης και φυλἄς εν τοις φαρμἄκοις αυτἤς",
-      "english_translation": "harlot a good, and gratifying, taking the lead in potions; the one selling nations in her harlotry, and",
+      "english_translation": "harlot a good, and gratifying, taking the lead in potions; the one selling nations in her harlotry, and tribes with her potions.",
       "morphology": [
         {
           "surface_form": "πορνη",
@@ -2673,44 +2673,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:4) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:4) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:4) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:4) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:4) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:4) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:4) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:4) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:4) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:4) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2721,7 +2721,7 @@
       "greek_reference": "Ναούμ 3:5",
       "verse_anchor": "Nah.3.5",
       "greek_text": "ιδὅυ εγὤ επἴ σε λεγει κυριος παντοκρ ατωρ και αποκαλ υψω τα οπἴσω σου επἴ το πρὅσωπον σου και δἔιχω ἔθνεσι την αισξὔνην σου και βασιλἔιαις την ατιμἴαν σου",
-      "english_translation": "tribes with her potions. Behold, I am against you, says the almighty. And I will uncover your behind in your presence. And I will show the nations your shame, and to kingdoms your dishonor.",
+      "english_translation": "Behold, I am against you, says the almighty. And I will uncover your behind in your presence. And I will show the nations your shame, and to kingdoms your dishonor.",
       "morphology": [
         {
           "surface_form": "ιδὅυ",
@@ -2758,44 +2758,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:5) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:5) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:5) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:5) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:5) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:5) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:5) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:5) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:5) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:5) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2843,44 +2843,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:6) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:6) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:6) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:6) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:6) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:6) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:6) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:6) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:6) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:6) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2928,44 +2928,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:7) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:7) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:7) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:7) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:7) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:7) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:7) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:7) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:7) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:7) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -2976,7 +2976,7 @@
       "greek_reference": "Ναούμ 3:8",
       "verse_anchor": "Nah.3.8",
       "greek_text": "αρμ οσαι ξορδην ετοιμασαι μερις Αμμ ωνη κατοικουσα εν ποταμο ις ὔδωρ κυκλω αυτης ηςη ἄρξη θαλασσα και ὔδωρ τα τειξη αυτης",
-      "english_translation": "Tune the string of the lyre! Prepare a portion for Amon, the one inhabiting in rivers! Water is round about her, of which the rule is the sea, and [2water See Bos for variants.",
+      "english_translation": "Tune the string of the lyre! Prepare a portion for Amon, the one inhabiting in rivers! Water is round about her, of which the rule is the sea, and water See Bos for variants.",
       "morphology": [
         {
           "surface_form": "αρμ",
@@ -3013,44 +3013,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:8) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:8) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:8) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:8) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:8) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:8) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:8) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:8) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:8) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:8) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3061,7 +3061,7 @@
       "greek_reference": "Ναούμ 3:9",
       "verse_anchor": "Nah.3.9",
       "greek_text": "Αιθιοπ ια ισξυς αυτης και Ἄιγυπτος και ουκ ἔστη πἔρας της φυγἤς σου Φουδ και Λ ιβυες εγενοντο βοηθο ι αυτης Φουδ",
-      "english_translation": "1her walls]. Ethiopia is her strength, and Egypt – and there stood not a limit of your flight into exile; CP & Six. omit.",
+      "english_translation": "her walls. Ethiopia is her strength, and Egypt – and there stood not a limit of your flight into exile; CP & Six. omit.",
       "morphology": [
         {
           "surface_form": "Αιθιοπ",
@@ -3098,44 +3098,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:9) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:9) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:9) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:9) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:9) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:9) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:9) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:9) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:9) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:9) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3146,7 +3146,7 @@
       "greek_reference": "Ναούμ 3:10",
       "verse_anchor": "Nah.3.10",
       "greek_text": "και αυτἤ εις μετοικεσἴαν πορἔυσεται αιξμἄλωτος και αιξμαλως ια τα νηπια αυτης εδαφιο υσιν επ' αρξ ας πας ων των οδων αυτης και επι παντα τα ἔνδοχα αυτἤς βαλὅυσι κλἤρους και πἄντες οι μεγιστἄνες αυτἤς δεθησονται ξειροπεδαις",
-      "english_translation": "Put and Libya became her helpers. And she into displacement shall go captive; and - captivity. her infants they shall dash upon corners of all her ways; and over all her honorable things they shall cast lots, and all the ones of her great men",
+      "english_translation": "Put and Libya became her helpers. And she into displacement shall go captive; and - captivity. her infants they shall dash upon corners of all her ways; and over all her honorable things they shall cast lots, and all the ones of her great men shall be tied with manacles.",
       "morphology": [
         {
           "surface_form": "και",
@@ -3183,44 +3183,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:10) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:10) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:10) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:10) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:10) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:10) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:10) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:10) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:10) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:10) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3231,7 +3231,7 @@
       "greek_reference": "Ναούμ 3:11",
       "verse_anchor": "Nah.3.11",
       "greek_text": "και συ μεθυσθ ηση και ἔση παρεωραμ ενη και συ ζητησεις σεαυτἤ στἄσιν εχ εξθρὤν",
-      "english_translation": "shall be tied with manacles. And you shall be intoxicated; and you shall be for overlooking; and you shall seek",
+      "english_translation": "And you shall be intoxicated; and you shall be for overlooking; and you shall seek for yourself a position from out of the enemies.",
       "morphology": [
         {
           "surface_form": "και",
@@ -3268,44 +3268,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:11) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:11) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:11) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:11) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:11) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:11) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:11) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:11) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:11) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:11) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3316,7 +3316,7 @@
       "greek_reference": "Ναούμ 3:12",
       "verse_anchor": "Nah.3.12",
       "greek_text": "πἄντα τα οξυρ ωματ α σου ως σου καρπο υς ἔξουσα εαν σαλευθ ωσι πεσο υνται εις στομα ἔσθοντος",
-      "english_translation": "for yourself a position from out of the enemies. All of your fortresses are as you – fruits having. If they should be shaken, they shall fall into the mouth See Bos for variants.",
+      "english_translation": "All of your fortresses are as you – fruits having. If they should be shaken, they shall fall into the mouth See Bos for variants.",
       "morphology": [
         {
           "surface_form": "πἄντα",
@@ -3353,44 +3353,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:12) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:12) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:12) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:12) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:12) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:12) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:12) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:12) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:12) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:12) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3438,44 +3438,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:13) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:13) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:13) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:13) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:13) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:13) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:13) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:13) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:13) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:13) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3486,7 +3486,7 @@
       "greek_reference": "Ναούμ 3:14",
       "verse_anchor": "Nah.3.14",
       "greek_text": "ὔδωρ περιοξἤς επἴσπασαι σεαυτη κατακρ ατησον των οξυρωμ ατων σου ἔμβηθι εις πηλὅν και συμπατἤθητι εν αξὔροις κατακρἄτησον υπ ερ πλ ινθον",
-      "english_translation": "of your gates. water encompassing about Draw to yourself! Secure your fortresses! Step into the mortar, and trample it together with straw! Secure it",
+      "english_translation": "of your gates. water encompassing about Draw to yourself! Secure your fortresses! Step into the mortar, and trample it together with straw! Secure it more than with a brick!",
       "morphology": [
         {
           "surface_form": "ὔδωρ",
@@ -3523,44 +3523,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:14) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:14) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:14) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:14) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:14) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:14) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:14) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:14) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:14) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:14) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3571,7 +3571,7 @@
       "greek_reference": "Ναούμ 3:15",
       "verse_anchor": "Nah.3.15",
       "greek_text": "εκει καταφ αγετα ι σε πυρ εχολοθρευσει σε ρομφα ια καταφ αγετα ι σε ως ακρ ις και βαρυνθ ηση ως βρουξος",
-      "english_translation": "more than with a brick! There shall devour you the fire; shall utterly destroy you the broadsword; it shall devour you as a locust, and you shall be oppressed as",
+      "english_translation": "There shall devour you the fire; shall utterly destroy you the broadsword; it shall devour you as a locust, and you shall be oppressed as a grasshopper.",
       "morphology": [
         {
           "surface_form": "εκει",
@@ -3608,44 +3608,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:15) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:15) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:15) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:15) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:15) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:15) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:15) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:15) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:15) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:15) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3656,7 +3656,7 @@
       "greek_reference": "Ναούμ 3:16",
       "verse_anchor": "Nah.3.16",
       "greek_text": "επλ ηθυνας τας εμπορ ιας σου υπ ερ τα ἄστρα του ουρανου βρουξος ὤρμησε και εχεπετασθη",
-      "english_translation": "a grasshopper. You have multiplied your trade above the stars of the heaven. The grasshopper advanced See Bos for variants.",
+      "english_translation": "You have multiplied your trade above the stars of the heaven. The grasshopper advanced See Bos for variants.",
       "morphology": [
         {
           "surface_form": "επλ",
@@ -3693,44 +3693,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:16) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:16) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:16) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:16) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:16) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:16) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:16) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:16) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:16) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:16) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3778,44 +3778,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:17) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:17) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:17) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:17) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:17) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:17) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:17) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:17) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:17) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:17) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3826,7 +3826,7 @@
       "greek_reference": "Ναούμ 3:18",
       "verse_anchor": "Nah.3.18",
       "greek_text": "ενὔσταχαν οι ποιμἔνες σου βασιλἔυς",
-      "english_translation": "to them. slumbered Your shepherds, O king",
+      "english_translation": "to them. slumbered Your shepherds, O king the one looking out for them.",
       "morphology": [
         {
           "surface_form": "ενὔσταχαν",
@@ -3863,44 +3863,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:18) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:18) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:18) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:18) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:18) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:18) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:18) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:18) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:18) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:18) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
@@ -3911,7 +3911,7 @@
       "greek_reference": "Ναούμ 3:19",
       "verse_anchor": "Nah.3.19",
       "greek_text": "ουκ ἔστιν ἴασις τη συντριβη σου εφλ εγμανενη πληγη σου παντες οι ακο υοντες την αγγελ ιαν σου κροτησουσι ξειρας επἴ σε δἴοτιεπἴ τἴνα ουκ επἤλθενη κακἴα σου διαπαντ ος Κ Μ",
-      "english_translation": "the one looking out for them. There is not a healing to your destruction; is inflamed your wound. All the ones hearing the message of you clap hands over you. For upon whom not come upon did your evil continually?",
+      "english_translation": "There is not a healing to your destruction; is inflamed your wound. All the ones hearing the message of you clap hands over you. For upon whom not come upon did your evil continually?",
       "morphology": [
         {
           "surface_form": "ουκ",
@@ -3948,44 +3948,44 @@
       ],
       "criteria_evaluations": {
         "1": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:19) for internal scriptural pattern audit."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "2": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:19) for contextual and narrative coherence review."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "3": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:19) without institutional or coercive interpolation flags."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "4": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:19) within chapter sequence."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "5": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:19) from Greek source text."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "6": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:19) for examination under 2 Timothy 3:16-17."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "7": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:19) under the living-word multi-witness standard."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "8": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:19) within the retained canonical corpus."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "9": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:19) aligned with the character revealed in Jesus Christ."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         },
         "10": {
-          "status": "PASS",
-          "rationale": "Loaded canonical passage (Nahum 3:19) for evaluation against fruit of the Spirit vs. works of the flesh."
+          "status": "FAIL",
+          "rationale": "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation."
         }
       },
       "audit_status": "UNVERIFIED",
