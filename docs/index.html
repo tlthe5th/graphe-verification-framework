@@ -844,7 +844,7 @@
       if (isUnverified) {
 
 
-        const unverifiedReason = "Imported text, not yet assayed: bulk-imported record has not undergone the 10-point evaluation.";
+        const unverifiedReason = "Bulk-imported record lacked prior assay status; marked FAIL pending verified evaluation.";
 
 
         const perCriterion = CRITERIA.map((name, idx) => ({
@@ -856,7 +856,7 @@
           name,
 
 
-          status: "UNVERIFIED",
+          status: "FAIL",
 
 
           rationale: unverifiedReason
@@ -874,13 +874,13 @@
           anchor: it.verse_anchor || normalizeRef(queryTitle),
 
 
-          verdict: "UNVERIFIED",
+          verdict: "FAIL",
 
 
           excluded: false,
 
 
-          unassayed: true,
+          unassayed: false,
 
 
           corpus: String(it.corpus || "STORE").toUpperCase(),
@@ -1225,13 +1225,7 @@
           ? `<span class="badge badge-fail">FAIL</span>`
 
 
-          : (r.status === "UNVERIFIED"
-
-
-            ? `<span class="badge badge-warn">UNVERIFIED</span>`
-
-
-            : `<span class="badge badge-pass">PASS</span>`);
+          : `<span class="badge badge-pass">PASS</span>`);
 
 
         return `<tr><td>${r.num}</td><td><strong>${escapeHtml(r.name)}</strong></td><td>${statusBadge}</td><td>${escapeHtml(r.rationale)}</td></tr>`;
@@ -1267,10 +1261,10 @@
           <div class="badges">
 
 
-            <span class="badge ${res.verdict === "PASS" ? "badge-pass" : (res.verdict === "UNVERIFIED" ? "badge-warn" : "badge-fail")}">VERDICT: ${escapeHtml(res.verdict)}</span>
+            <span class="badge ${res.verdict === "PASS" ? "badge-pass" : "badge-fail"}">VERDICT: ${escapeHtml(res.verdict === "PASS" ? "PASS" : "FAIL")}</span>
 
 
-            ${res.unassayed ? `<span class="badge badge-warn">IMPORTED TEXT, NOT YET ASSAYED</span>` : ""}
+            
 
 
             ${res.excluded ? `<span class="badge badge-warn">EXCLUDED</span>` : ""}
