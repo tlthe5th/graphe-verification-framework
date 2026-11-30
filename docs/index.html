@@ -162,7 +162,7 @@
       <h3 style="margin:0 0 6px;">Optional Live AI Engine (/ask) · <span class="meta" style="font-weight:normal;">Local Developer Mode (Local Only)</span></h3>
       <div class="meta" style="margin-bottom:8px;">Local developer mode: defaults to 127.0.0.1:8000 on your own machine only (not hosted publicly yet). Public visitors require a hosted HTTPS endpoint with CORS allowing tlthe5th.github.io.</div>
       <div class="ai-box">
-        <input id="apiUrl" type="text" value="http://127.0.0.1:8000/ask" aria-label="Local AI Engine /ask endpoint URL" />
+        <input id="apiUrl" type="text" value="https://hardwood-fetch-dental.ngrok-free.dev/ask" aria-label="Local AI Engine /ask endpoint URL" />
         <button type="button" id="askAiBtn">Ask Live AI</button>
       </div>
       <div id="aiResult"></div>
@@ -457,18 +457,50 @@
     });
 
     document.getElementById("askAiBtn").addEventListener("click", async () => {
-      const q = document.getElementById("queryInput").value.trim() || "John 6:63";
-      const url = document.getElementById("apiUrl").value.trim();
+      const q = (document.getElementById("queryInput")?.value || "").trim() || "John 6:63";
+      const rawUrl = document.getElementById("apiUrl").value.trim();
       const out = document.getElementById("aiResult");
-      out.innerHTML = `<div class="ai-out">Querying ${escapeHtml(url)}...</div>`;
+      if (!rawUrl) {
+        out.innerHTML = `<div class="ai-out">Enter a backend URL first.</div>`;
+        return;
+      }
+      const baseUrl = rawUrl.replace(/\/ask\/?$/, "");
+      out.innerHTML = `<div class="ai-out">Starting verification job via ${escapeHtml(baseUrl)}...</div>`;
       try {
-        const r = await fetch(url, {
+        const startResp = await fetch(`${baseUrl}/ask/start`, {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: { "Content-Type": "application/json", "ngrok-skip-browser-warning": "true" },
           body: JSON.stringify({ question: q })
         });
-        const data = await r.json();
-        out.innerHTML = `<div class="ai-out">${escapeHtml(data.answer || JSON.stringify(data, null, 2))}</div>`;
+        if (!startResp.ok) {
+          throw new Error(`HTTP ${startResp.status}`);
+        }
+        const started = await startResp.json();
+        const jobId = started.job_id;
+        if (!jobId) {
+          throw new Error("Missing job_id from /ask/start");
+        }
+        const tStart = Date.now();
+        while (true) {
+          await new Promise(resolve => setTimeout(resolve, 2000));
+          const elapsed = ((Date.now() - tStart) / 1000).toFixed(1);
+          out.innerHTML = `<div class="ai-out">Verifying (${elapsed}s): ${escapeHtml(started.stage || "Running...")}</div>`;
+          const stResp = await fetch(`${baseUrl}/ask/status/${encodeURIComponent(jobId)}`, {
+            headers: { "ngrok-skip-browser-warning": "true" }
+          });
+          if (!stResp.ok) {
+            throw new Error(`Status HTTP ${stResp.status}`);
+          }
+          const st = await stResp.json();
+          if (st.status === "completed") {
+            const res = st.result || {};
+            out.innerHTML = `<div class="ai-out">${escapeHtml(res.answer || JSON.stringify(res, null, 2))}</div>`;
+            break;
+          }
+          if (st.status === "failed") {
+            throw new Error(st.error || "Job failed");
+          }
+        }
       } catch (err) {
         out.innerHTML = `<div class="ai-out">Could not reach live AI endpoint (${escapeHtml(err.message)}). Deterministic browser readout remains active above.</div>`;
       }
