@@ -459,7 +459,8 @@
 
     document.getElementById("askAiBtn").addEventListener("click", async () => {
       const q = (document.getElementById("queryInput")?.value || document.getElementById("livePrompt")?.value || "").trim() || "John 6:63";
-      const rawUrl = document.getElementById("apiUrl").value.trim();
+      const RELAY_TARGET = "https://hardwood-fetch-dental.ngrok-free.dev/ask";
+      const rawUrl = (document.getElementById("apiUrl")?.value || "").trim() || RELAY_TARGET;
       const out = document.getElementById("aiResult");
       if (!rawUrl) {
         out.innerHTML = `<div class="ai-out">Enter a backend URL first.</div>`;
