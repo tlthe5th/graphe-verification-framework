@@ -159,10 +159,11 @@
     <div id="resultArea"></div>
 
     <div class="card">
-      <h3 style="margin:0 0 6px;">Optional Live AI Engine (/ask) · <span class="meta" style="font-weight:normal;">Local Developer Mode (Local Only)</span></h3>
-      <div class="meta" style="margin-bottom:8px;">Local developer mode: defaults to 127.0.0.1:8000 on your own machine only (not hosted publicly yet). Public visitors require a hosted HTTPS endpoint with CORS allowing tlthe5th.github.io.</div>
+      <h3 style="margin:0 0 6px;">Live AI Engine <span class="meta" style="font-weight:normal;">· Connected</span></h3>
+      <div class="meta" style="margin-bottom:8px;">Enter a question or prompt below and click Ask Live AI.</div>
       <div class="ai-box">
-        <input id="apiUrl" type="text" value="https://hardwood-fetch-dental.ngrok-free.dev/ask" aria-label="Local AI Engine /ask endpoint URL" />
+        <input id="livePrompt" type="text" value="" placeholder="Type your question or prompt..." aria-label="Question or prompt" />
+        <input id="apiUrl" type="hidden" value="" />
         <button type="button" id="askAiBtn">Ask Live AI</button>
       </div>
       <div id="aiResult"></div>
@@ -457,7 +458,7 @@
     });
 
     document.getElementById("askAiBtn").addEventListener("click", async () => {
-      const q = (document.getElementById("queryInput")?.value || "").trim() || "John 6:63";
+      const q = (document.getElementById("livePrompt")?.value || document.getElementById("queryInput")?.value || "").trim() || "John 6:63";
       const rawUrl = document.getElementById("apiUrl").value.trim();
       const out = document.getElementById("aiResult");
       if (!rawUrl) {
